@@ -1,0 +1,85 @@
+{
+  "case_id": "case_43",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_71",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "campaign_briefs/samsung.md",
+    "case_43",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "delivery_820",
+    "delivery_821",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1639",
+    "outcome-report_1640",
+    "outcome-report_1641",
+    "outcome-report_1642",
+    "outcome-report_1643",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "samsung.md",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "scope_333",
+    "secondary-report_590",
+    "secondary-report_591",
+    "secondary-report_889",
+    "secondary-report_890"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_333"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_43",
+      "input_tokens": 4371,
+      "output_tokens": 401,
+      "estimated_cost_usd": 0.00239,
+      "latency_ms": 5337,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

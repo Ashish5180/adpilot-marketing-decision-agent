@@ -1,0 +1,76 @@
+{
+  "case_id": "case_212",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-18",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_216",
+    "ad-limit_217",
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "bose.md",
+    "campaign_26",
+    "campaign_briefs/bose.md",
+    "case_212",
+    "delivery_1496",
+    "delivery_1497",
+    "delivery_1498",
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "outcome-report_3146",
+    "outcome-report_3147",
+    "outcome-report_3148",
+    "outcome-report_3149",
+    "outcome-report_3150",
+    "outcome-report_3151",
+    "outcome-report_3152",
+    "scope_772",
+    "scope_773",
+    "secondary-report_1565",
+    "secondary-report_1566",
+    "secondary-report_1567"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_772"
+        },
+        "allocation_usd": 77.0
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_773"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "baseline_unallocated_usd": 43.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_212",
+      "input_tokens": 5103,
+      "output_tokens": 470,
+      "estimated_cost_usd": 0.0027932,
+      "latency_ms": 5998,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

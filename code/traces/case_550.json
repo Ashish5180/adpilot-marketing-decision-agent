@@ -1,0 +1,90 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_550",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "campaign_briefs/target.md",
+    "case_550",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_529",
+    "delivery_530",
+    "delivery_531",
+    "delivery_722",
+    "delivery_723",
+    "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+    "media/target/airpods-max-product-still-1136690552479592.jpg",
+    "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_1113",
+    "outcome-report_1114",
+    "outcome-report_1115",
+    "outcome-report_1116",
+    "outcome-report_1117",
+    "outcome-report_1118",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_131",
+    "scope_1317",
+    "scope_132",
+    "scope_259",
+    "scope_260",
+    "secondary-report_584",
+    "secondary-report_585",
+    "secondary-report_618",
+    "secondary-report_619",
+    "secondary-report_620",
+    "target.md"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_550",
+      "input_tokens": 5663,
+      "output_tokens": 617,
+      "estimated_cost_usd": 0.0032524000000000003,
+      "latency_ms": 7959,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

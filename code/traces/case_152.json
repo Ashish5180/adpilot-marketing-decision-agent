@@ -1,0 +1,85 @@
+{
+  "case_id": "case_152",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md",
+    "case_152",
+    "dailyobjects.md",
+    "delivery_2040",
+    "delivery_2041",
+    "delivery_2042",
+    "delivery_2043",
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "outcome-report_4286",
+    "outcome-report_4287",
+    "outcome-report_4288",
+    "outcome-report_4289",
+    "outcome-report_4290",
+    "outcome-report_4291",
+    "outcome-report_4292",
+    "outcome-report_4293",
+    "scope_1138",
+    "scope_1139",
+    "scope_1140",
+    "secondary-report_2098",
+    "secondary-report_2099",
+    "secondary-report_2100"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1139"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_152",
+      "input_tokens": 5471,
+      "output_tokens": 403,
+      "estimated_cost_usd": 0.0028332,
+      "latency_ms": 5690,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_152",
+      "input_tokens": 4524,
+      "output_tokens": 723,
+      "estimated_cost_usd": 0.0029664,
+      "latency_ms": 11203,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

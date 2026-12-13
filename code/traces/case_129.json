@@ -1,0 +1,78 @@
+{
+  "case_id": "case_129",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_84",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "campaign_briefs/postman.md",
+    "case_129",
+    "delivery_896",
+    "delivery_897",
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "media/postman/api-platform-guide-908447204974668.jpg",
+    "outcome-report_1817",
+    "outcome-report_1818",
+    "outcome-report_1819",
+    "outcome-report_1820",
+    "postman.md",
+    "scope_383",
+    "secondary-report_965",
+    "secondary-report_966"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_383"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "baseline_unallocated_usd": 70.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_129",
+      "input_tokens": 4261,
+      "output_tokens": 362,
+      "estimated_cost_usd": 0.0022836,
+      "latency_ms": 5166,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_129",
+      "input_tokens": 3269,
+      "output_tokens": 679,
+      "estimated_cost_usd": 0.002394,
+      "latency_ms": 9992,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

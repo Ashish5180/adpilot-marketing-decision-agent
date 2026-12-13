@@ -1,0 +1,112 @@
+{
+  "case_id": "case_512",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_398",
+    "ad-limit_399",
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_10",
+    "ad_11",
+    "ad_145",
+    "campaign_02",
+    "campaign_briefs/target.md",
+    "case_512",
+    "delivery_1809",
+    "delivery_1810",
+    "delivery_1811",
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723",
+    "media/best-buy/garmin-holiday-smartwatch-gift-2496253980905304.jpg",
+    "media/target/airpods-max-product-still-1136690552479592.jpg",
+    "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+    "media/target/apple-holiday-assortment-1332346628909092.jpg",
+    "media/target/apple-watch-series-12-1413050974101019.jpg",
+    "outcome-report_1045",
+    "outcome-report_1046",
+    "outcome-report_1047",
+    "outcome-report_1048",
+    "outcome-report_3799",
+    "outcome-report_3800",
+    "outcome-report_3801",
+    "outcome-report_3802",
+    "outcome-report_3803",
+    "outcome-report_3804",
+    "outcome-report_3805",
+    "outcome-report_4252",
+    "outcome-report_4253",
+    "outcome-report_4809",
+    "outcome-report_4810",
+    "scope_1124",
+    "scope_1317",
+    "scope_259",
+    "scope_260",
+    "scope_980",
+    "scope_981",
+    "secondary-report_1878",
+    "secondary-report_1879",
+    "secondary-report_1880",
+    "secondary-report_584",
+    "secondary-report_585",
+    "target.md"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_980"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_981"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "baseline_unallocated_usd": 28.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_512",
+      "input_tokens": 5366,
+      "output_tokens": 458,
+      "estimated_cost_usd": 0.0028792,
+      "latency_ms": 5399,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_512",
+      "input_tokens": 4658,
+      "output_tokens": 959,
+      "estimated_cost_usd": 0.0033976,
+      "latency_ms": 12165,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

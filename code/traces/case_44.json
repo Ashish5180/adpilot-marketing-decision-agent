@@ -1,0 +1,61 @@
+{
+  "case_id": "case_44",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "barnes-and-noble.md",
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md",
+    "case_44",
+    "delivery_2374",
+    "delivery_2375",
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "outcome-report_4983",
+    "outcome-report_4984",
+    "outcome-report_4985",
+    "outcome-report_4986",
+    "scope_1380",
+    "secondary-report_2385",
+    "secondary-report_2386"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1380"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_44",
+      "input_tokens": 4188,
+      "output_tokens": 441,
+      "estimated_cost_usd": 0.0023808,
+      "latency_ms": 6202,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

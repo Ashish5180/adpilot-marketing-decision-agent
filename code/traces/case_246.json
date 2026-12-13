@@ -1,0 +1,107 @@
+{
+  "case_id": "case_246",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_246",
+    "ad-limit_851",
+    "ad-limit_853",
+    "ad-limit_855",
+    "ad-limit_856",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "campaign_briefs/cursor.md",
+    "case_246",
+    "cursor.md",
+    "delivery_2113",
+    "delivery_2114",
+    "delivery_2115",
+    "media/cursor/demo-first-review-1533986461599660.mp4",
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "outcome-report_4438",
+    "outcome-report_4439",
+    "outcome-report_4440",
+    "outcome-report_4441",
+    "outcome-report_4442",
+    "outcome-report_4443",
+    "outcome-report_5246",
+    "outcome-report_5247",
+    "scope_1190",
+    "scope_1191",
+    "secondary-report_2161",
+    "secondary-report_2162",
+    "secondary-report_2163",
+    "video-segment_591",
+    "video-segment_592",
+    "video-segment_593",
+    "video-segment_594",
+    "video-segment_595",
+    "video-segment_596"
+  ],
+  "media_inspected": [
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "media/cursor/demo-first-review-1533986461599660.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1190"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_246",
+      "input_tokens": 4155,
+      "output_tokens": 557,
+      "estimated_cost_usd": 0.0025532,
+      "latency_ms": 7644,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_246",
+      "input_tokens": 2757,
+      "output_tokens": 556,
+      "estimated_cost_usd": 0.0019924,
+      "latency_ms": 7555,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_246",
+      "input_tokens": 8822,
+      "output_tokens": 1081,
+      "estimated_cost_usd": 0.005258400000000001,
+      "latency_ms": 12251,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

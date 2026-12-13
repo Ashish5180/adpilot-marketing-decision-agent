@@ -1,0 +1,95 @@
+{
+  "case_id": "case_611",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "campaign_briefs/cursor.md",
+    "case_611",
+    "cursor.md",
+    "delivery_1926",
+    "delivery_1927",
+    "delivery_1928",
+    "delivery_1929",
+    "delivery_1930",
+    "delivery_1931",
+    "media/cursor/demo-first-review-1533986461599660.mp4",
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "outcome-report_4048",
+    "outcome-report_4049",
+    "outcome-report_4050",
+    "outcome-report_4051",
+    "outcome-report_4052",
+    "outcome-report_4053",
+    "outcome-report_4054",
+    "outcome-report_4055",
+    "outcome-report_4056",
+    "outcome-report_4057",
+    "outcome-report_4058",
+    "outcome-report_4059",
+    "scope_1058",
+    "scope_1059",
+    "scope_1060",
+    "secondary-report_1995",
+    "secondary-report_1996",
+    "secondary-report_1997",
+    "secondary-report_1998",
+    "secondary-report_1999",
+    "secondary-report_2000"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1058"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 4,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_611",
+      "input_tokens": 6203,
+      "output_tokens": 566,
+      "estimated_cost_usd": 0.0033868,
+      "latency_ms": 7270,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_611",
+      "input_tokens": 5778,
+      "output_tokens": 1241,
+      "estimated_cost_usd": 0.0042968,
+      "latency_ms": 17967,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

@@ -1,0 +1,85 @@
+{
+  "case_id": "case_168",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_87",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "att.md",
+    "campaign_06",
+    "campaign_briefs/att.md",
+    "case_168",
+    "delivery_929",
+    "delivery_930",
+    "delivery_931",
+    "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "outcome-report_1891",
+    "outcome-report_1892",
+    "outcome-report_1893",
+    "outcome-report_1894",
+    "outcome-report_1895",
+    "outcome-report_1896",
+    "outcome-report_1897",
+    "outcome-report_1898",
+    "scope_404",
+    "scope_405",
+    "secondary-report_1000",
+    "secondary-report_998",
+    "secondary-report_999"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "baseline_unallocated_usd": 73.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_168",
+      "input_tokens": 4918,
+      "output_tokens": 572,
+      "estimated_cost_usd": 0.0028824000000000002,
+      "latency_ms": 8142,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_168",
+      "input_tokens": 4310,
+      "output_tokens": 734,
+      "estimated_cost_usd": 0.0028984,
+      "latency_ms": 10729,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Request explicitly asks to propose/design a follow-up test, but comparisons_json has no status='proposed' entry."
+  ],
+  "error": null
+}

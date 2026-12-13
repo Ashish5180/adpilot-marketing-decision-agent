@@ -1,0 +1,66 @@
+{
+  "case_id": "case_421",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-18",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_110",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "campaign_briefs/postman.md",
+    "case_421",
+    "delivery_1144",
+    "delivery_1145",
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "media/postman/api-platform-guide-908447204974668.jpg",
+    "outcome-report_2384",
+    "outcome-report_2385",
+    "outcome-report_2386",
+    "outcome-report_2387",
+    "outcome-report_2388",
+    "postman.md",
+    "scope_546",
+    "secondary-report_1213",
+    "secondary-report_1214"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_546"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_421",
+      "input_tokens": 4237,
+      "output_tokens": 443,
+      "estimated_cost_usd": 0.0024036000000000005,
+      "latency_ms": 6510,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

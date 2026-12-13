@@ -1,0 +1,85 @@
+{
+  "case_id": "case_188",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_661",
+    "ad-limit_662",
+    "ad-limit_664",
+    "ad-limit_665",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md",
+    "case_188",
+    "dailyobjects.md",
+    "delivery_2065",
+    "delivery_2066",
+    "delivery_2067",
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "outcome-report_4339",
+    "outcome-report_4340",
+    "outcome-report_4341",
+    "outcome-report_4342",
+    "outcome-report_4343",
+    "outcome-report_4344",
+    "scope_1156",
+    "scope_1157",
+    "secondary-report_2119",
+    "secondary-report_2120",
+    "secondary-report_2121"
+  ],
+  "media_inspected": [
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1156"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_188",
+      "input_tokens": 1068,
+      "output_tokens": 212,
+      "estimated_cost_usd": 0.0007664000000000001,
+      "latency_ms": 3302,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_188",
+      "input_tokens": 5902,
+      "output_tokens": 561,
+      "estimated_cost_usd": 0.0032584000000000003,
+      "latency_ms": 7441,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

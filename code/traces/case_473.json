@@ -1,0 +1,82 @@
+{
+  "case_id": "case_473",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-05",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_370",
+    "ad-limit_371",
+    "ad-limit_372",
+    "ad-limit_373",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "apple.md",
+    "campaign_08",
+    "campaign_briefs/apple.md",
+    "case_473",
+    "delivery_1769",
+    "delivery_1770",
+    "media/apple/android-trade-in-1059952120380116.jpg",
+    "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "outcome-report_3717",
+    "outcome-report_3718",
+    "outcome-report_3719",
+    "outcome-report_3720",
+    "scope_951",
+    "scope_952",
+    "secondary-report_1838",
+    "secondary-report_1839"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_952"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "baseline_unallocated_usd": 78.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_473",
+      "input_tokens": 4566,
+      "output_tokens": 406,
+      "estimated_cost_usd": 0.002476,
+      "latency_ms": 5515,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_473",
+      "input_tokens": 3620,
+      "output_tokens": 722,
+      "estimated_cost_usd": 0.0026032,
+      "latency_ms": 8874,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

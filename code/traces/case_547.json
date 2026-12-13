@@ -1,0 +1,92 @@
+{
+  "case_id": "case_547",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-20",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "bose.md",
+    "campaign_26",
+    "campaign_briefs/bose.md",
+    "case_547",
+    "delivery_1852",
+    "delivery_1853",
+    "delivery_1854",
+    "delivery_1855",
+    "delivery_1856",
+    "delivery_1857",
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "outcome-report_3892",
+    "outcome-report_3893",
+    "outcome-report_3894",
+    "outcome-report_3895",
+    "outcome-report_3896",
+    "outcome-report_3897",
+    "outcome-report_3898",
+    "outcome-report_3899",
+    "outcome-report_3900",
+    "outcome-report_3901",
+    "outcome-report_3902",
+    "outcome-report_3903",
+    "scope_1010",
+    "scope_1011",
+    "scope_1012",
+    "secondary-report_1921",
+    "secondary-report_1922",
+    "secondary-report_1923",
+    "secondary-report_1924",
+    "secondary-report_1925",
+    "secondary-report_1926"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_1011"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 4,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_547",
+      "input_tokens": 6180,
+      "output_tokens": 546,
+      "estimated_cost_usd": 0.0033456,
+      "latency_ms": 6907,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_547",
+      "input_tokens": 5749,
+      "output_tokens": 1195,
+      "estimated_cost_usd": 0.0042116,
+      "latency_ms": 14813,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

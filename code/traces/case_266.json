@@ -1,0 +1,77 @@
+{
+  "case_id": "case_266",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-14",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_240",
+    "ad-limit_241",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12",
+    "campaign_briefs/ramp.md",
+    "case_266",
+    "delivery_1560",
+    "delivery_1561",
+    "delivery_1562",
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "outcome-report_3282",
+    "outcome-report_3283",
+    "outcome-report_3284",
+    "outcome-report_3285",
+    "outcome-report_3286",
+    "outcome-report_3287",
+    "outcome-report_3288",
+    "ramp.md",
+    "scope_810",
+    "scope_811",
+    "secondary-report_1629",
+    "secondary-report_1630",
+    "secondary-report_1631"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_810"
+        },
+        "allocation_usd": 65.0
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_811"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "baseline_unallocated_usd": 30.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_266",
+      "input_tokens": 5091,
+      "output_tokens": 565,
+      "estimated_cost_usd": 0.0029404,
+      "latency_ms": 7985,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

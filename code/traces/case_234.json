@@ -1,0 +1,95 @@
+{
+  "case_id": "case_234",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-07",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "campaign_briefs/lovable.md",
+    "case_234",
+    "delivery_1522",
+    "delivery_1523",
+    "delivery_1524",
+    "delivery_1525",
+    "delivery_1526",
+    "delivery_1527",
+    "lovable.md",
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+    "outcome-report_3200",
+    "outcome-report_3201",
+    "outcome-report_3202",
+    "outcome-report_3203",
+    "outcome-report_3204",
+    "outcome-report_3205",
+    "outcome-report_3206",
+    "outcome-report_3207",
+    "outcome-report_3208",
+    "outcome-report_3209",
+    "outcome-report_3210",
+    "outcome-report_3211",
+    "scope_787",
+    "scope_788",
+    "scope_789",
+    "secondary-report_1591",
+    "secondary-report_1592",
+    "secondary-report_1593",
+    "secondary-report_1594",
+    "secondary-report_1595",
+    "secondary-report_1596"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_788"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 4,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_234",
+      "input_tokens": 6180,
+      "output_tokens": 436,
+      "estimated_cost_usd": 0.0031696,
+      "latency_ms": 5957,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_234",
+      "input_tokens": 5624,
+      "output_tokens": 1105,
+      "estimated_cost_usd": 0.0040176,
+      "latency_ms": 13794,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

@@ -1,0 +1,86 @@
+{
+  "case_id": "case_484",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "campaign_briefs/draftkings.md",
+    "case_484",
+    "delivery_1775",
+    "delivery_1776",
+    "delivery_1777",
+    "delivery_1778",
+    "draftkings.md",
+    "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "media/draftkings/football-season-app-1321092556798997.jpg",
+    "outcome-report_3729",
+    "outcome-report_3730",
+    "outcome-report_3731",
+    "outcome-report_3732",
+    "outcome-report_3733",
+    "outcome-report_3734",
+    "outcome-report_3735",
+    "outcome-report_3736",
+    "scope_957",
+    "scope_958",
+    "scope_959",
+    "scope_960",
+    "secondary-report_1844",
+    "secondary-report_1845",
+    "secondary-report_1846",
+    "secondary-report_1847"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_957"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_484",
+      "input_tokens": 5115,
+      "output_tokens": 478,
+      "estimated_cost_usd": 0.0028108,
+      "latency_ms": 8684,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_484",
+      "input_tokens": 4250,
+      "output_tokens": 813,
+      "estimated_cost_usd": 0.0030008,
+      "latency_ms": 10444,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

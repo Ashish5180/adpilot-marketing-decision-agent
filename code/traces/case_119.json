@@ -1,0 +1,83 @@
+{
+  "case_id": "case_119",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_82",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12",
+    "campaign_briefs/ramp.md",
+    "case_119",
+    "delivery_887",
+    "delivery_888",
+    "delivery_889",
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "outcome-report_1795",
+    "outcome-report_1796",
+    "outcome-report_1797",
+    "outcome-report_1798",
+    "outcome-report_1799",
+    "outcome-report_1800",
+    "outcome-report_1801",
+    "outcome-report_1802",
+    "ramp.md",
+    "scope_377",
+    "scope_378",
+    "secondary-report_956",
+    "secondary-report_957",
+    "secondary-report_958"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_377"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "baseline_unallocated_usd": 65.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_119",
+      "input_tokens": 4819,
+      "output_tokens": 491,
+      "estimated_cost_usd": 0.0027132000000000002,
+      "latency_ms": 8787,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_119",
+      "input_tokens": 4136,
+      "output_tokens": 666,
+      "estimated_cost_usd": 0.00272,
+      "latency_ms": 11278,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Request explicitly asks to propose/design a follow-up test, but comparisons_json has no status='proposed' entry."
+  ],
+  "error": null
+}

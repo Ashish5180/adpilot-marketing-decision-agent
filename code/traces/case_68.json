@@ -1,0 +1,126 @@
+{
+  "case_id": "case_68",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-27",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "campaign_briefs/nike.md",
+    "case_68",
+    "delivery_1974",
+    "delivery_1975",
+    "delivery_1976",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "media/nike/air-monarch-work-3422506447952881.jpg",
+    "nike.md",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4147",
+    "outcome-report_4148",
+    "outcome-report_4149",
+    "outcome-report_4150",
+    "outcome-report_4151",
+    "outcome-report_4152",
+    "outcome-report_4153",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1092",
+    "scope_1093",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "secondary-report_2041",
+    "secondary-report_2042",
+    "secondary-report_2043",
+    "secondary-report_600",
+    "secondary-report_601"
+  ],
+  "media_inspected": [
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "media/nike/air-monarch-work-3422506447952881.jpg",
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1092"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_68",
+      "input_tokens": 1183,
+      "output_tokens": 187,
+      "estimated_cost_usd": 0.0007724000000000001,
+      "latency_ms": 3240,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_68",
+      "input_tokens": 1177,
+      "output_tokens": 195,
+      "estimated_cost_usd": 0.0007827999999999999,
+      "latency_ms": 3187,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_68",
+      "input_tokens": 1181,
+      "output_tokens": 311,
+      "estimated_cost_usd": 0.00097,
+      "latency_ms": 4479,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_68",
+      "input_tokens": 6869,
+      "output_tokens": 571,
+      "estimated_cost_usd": 0.0036612000000000003,
+      "latency_ms": 7679,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

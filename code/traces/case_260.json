@@ -1,0 +1,82 @@
+{
+  "case_id": "case_260",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_98",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "campaign_briefs/nvidia.md",
+    "case_260",
+    "delivery_1010",
+    "delivery_1011",
+    "delivery_1012",
+    "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "nvidia.md",
+    "outcome-report_2079",
+    "outcome-report_2080",
+    "outcome-report_2081",
+    "outcome-report_2082",
+    "outcome-report_2084",
+    "outcome-report_2085",
+    "outcome-report_2086",
+    "scope_457",
+    "scope_458",
+    "secondary-report_1079",
+    "secondary-report_1080",
+    "secondary-report_1081"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_457"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "baseline_unallocated_usd": 60.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_260",
+      "input_tokens": 4783,
+      "output_tokens": 810,
+      "estimated_cost_usd": 0.0032091999999999997,
+      "latency_ms": 12768,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_260",
+      "input_tokens": 4268,
+      "output_tokens": 1155,
+      "estimated_cost_usd": 0.0035551999999999997,
+      "latency_ms": 15934,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

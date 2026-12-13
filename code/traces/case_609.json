@@ -1,0 +1,64 @@
+{
+  "case_id": "case_609",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_126",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "campaign_briefs/github.md",
+    "case_609",
+    "delivery_1298",
+    "delivery_1299",
+    "github.md",
+    "media/github/automate-release-notes-1123269653856922.mp4",
+    "media/github/one-patch-every-repo-1029248403561261.mp4",
+    "outcome-report_2729",
+    "outcome-report_2730",
+    "outcome-report_2731",
+    "outcome-report_2732",
+    "scope_646",
+    "secondary-report_1367",
+    "secondary-report_1368"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_646"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "baseline_unallocated_usd": 65.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_609",
+      "input_tokens": 4247,
+      "output_tokens": 411,
+      "estimated_cost_usd": 0.0023564000000000002,
+      "latency_ms": 6266,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

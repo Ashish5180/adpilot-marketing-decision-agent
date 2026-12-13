@@ -1,0 +1,136 @@
+{
+  "case_id": "case_426",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-09",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_24",
+    "ad-limit_25",
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "cadbury.md",
+    "campaign_04",
+    "campaign_briefs/cadbury.md",
+    "case_426",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727",
+    "delivery_765",
+    "delivery_766",
+    "delivery_767",
+    "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_1529",
+    "outcome-report_1530",
+    "outcome-report_1531",
+    "outcome-report_1532",
+    "outcome-report_1533",
+    "outcome-report_1534",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1143",
+    "scope_1176",
+    "scope_263",
+    "scope_264",
+    "scope_297",
+    "scope_298",
+    "secondary-report_588",
+    "secondary-report_589",
+    "secondary-report_834",
+    "secondary-report_835",
+    "secondary-report_836"
+  ],
+  "media_inspected": [
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_297"
+        },
+        "allocation_usd": 58.0
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_298"
+        },
+        "allocation_usd": 77.0
+      }
+    ],
+    "baseline_unallocated_usd": 46.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_426",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_426",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_426",
+      "input_tokens": 7668,
+      "output_tokens": 451,
+      "estimated_cost_usd": 0.0037888,
+      "latency_ms": 7689,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_426",
+      "input_tokens": 7145,
+      "output_tokens": 602,
+      "estimated_cost_usd": 0.0038212,
+      "latency_ms": 12341,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'.; Request/active limits give test pricing or inventory slots, but no status='proposed' comparison was provided."
+  ],
+  "error": null
+}

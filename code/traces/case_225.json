@@ -1,0 +1,64 @@
+{
+  "case_id": "case_225",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_91",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "amul.md",
+    "campaign_16",
+    "campaign_briefs/amul.md",
+    "case_225",
+    "delivery_970",
+    "delivery_971",
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "outcome-report_1986",
+    "outcome-report_1987",
+    "outcome-report_1988",
+    "outcome-report_1989",
+    "scope_431",
+    "scope_432",
+    "secondary-report_1039",
+    "secondary-report_1040"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_432"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "baseline_unallocated_usd": 75.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_225",
+      "input_tokens": 4339,
+      "output_tokens": 410,
+      "estimated_cost_usd": 0.0023916000000000002,
+      "latency_ms": 5828,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

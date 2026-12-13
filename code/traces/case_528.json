@@ -1,0 +1,67 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_528",
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "campaign_briefs/puma.md",
+    "case_528",
+    "delivery_651",
+    "delivery_652",
+    "delivery_653",
+    "media/puma/app-early-access-1829335934289583.jpg",
+    "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "outcome-report_1357",
+    "outcome-report_1358",
+    "outcome-report_1359",
+    "outcome-report_1360",
+    "outcome-report_1361",
+    "outcome-report_1362",
+    "puma.md",
+    "scope_211",
+    "scope_212",
+    "secondary-report_745",
+    "secondary-report_746",
+    "secondary-report_747"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_528",
+      "input_tokens": 5387,
+      "output_tokens": 695,
+      "estimated_cost_usd": 0.0032668000000000003,
+      "latency_ms": 56290,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

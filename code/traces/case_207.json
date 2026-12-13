@@ -1,0 +1,86 @@
+{
+  "case_id": "case_207",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-25",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_513",
+    "ad-limit_514",
+    "ad-limit_515",
+    "ad-limit_516",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "campaign_briefs/linkedin.md",
+    "case_207",
+    "delivery_2393",
+    "delivery_2394",
+    "linkedin.md",
+    "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "outcome-report_5021",
+    "outcome-report_5022",
+    "outcome-report_5023",
+    "outcome-report_5024",
+    "scope_1394",
+    "scope_1395",
+    "secondary-report_2404",
+    "secondary-report_2405"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_1394"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_1395"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "baseline_unallocated_usd": 15.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_207",
+      "input_tokens": 4672,
+      "output_tokens": 602,
+      "estimated_cost_usd": 0.002832,
+      "latency_ms": 7350,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_207",
+      "input_tokens": 3970,
+      "output_tokens": 975,
+      "estimated_cost_usd": 0.003148,
+      "latency_ms": 11443,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

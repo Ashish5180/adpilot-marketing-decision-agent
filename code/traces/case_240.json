@@ -1,0 +1,74 @@
+{
+  "case_id": "case_240",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-10",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "campaign_briefs/cursor.md",
+    "case_240",
+    "cursor.md",
+    "delivery_2103",
+    "delivery_2104",
+    "delivery_2105",
+    "delivery_2106",
+    "media/cursor/demo-first-review-1533986461599660.mp4",
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "outcome-report_4417",
+    "outcome-report_4418",
+    "outcome-report_4419",
+    "outcome-report_4420",
+    "outcome-report_4421",
+    "outcome-report_4422",
+    "outcome-report_4423",
+    "outcome-report_4424",
+    "outcome-report_4425",
+    "scope_1183",
+    "scope_1184",
+    "scope_1185",
+    "secondary-report_2152",
+    "secondary-report_2153",
+    "secondary-report_2154"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1184"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_240",
+      "input_tokens": 5218,
+      "output_tokens": 543,
+      "estimated_cost_usd": 0.0029560000000000003,
+      "latency_ms": 8102,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

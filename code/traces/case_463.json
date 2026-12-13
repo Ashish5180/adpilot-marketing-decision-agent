@@ -1,0 +1,96 @@
+{
+  "case_id": "case_463",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_358",
+    "ad-limit_359",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "campaign_briefs/nike.md",
+    "case_463",
+    "delivery_1753",
+    "delivery_1754",
+    "delivery_1755",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "media/nike/air-monarch-work-3422506447952881.jpg",
+    "nike.md",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_3683",
+    "outcome-report_3684",
+    "outcome-report_3685",
+    "outcome-report_3686",
+    "outcome-report_3687",
+    "outcome-report_3688",
+    "outcome-report_3689",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "scope_940",
+    "scope_941",
+    "secondary-report_1822",
+    "secondary-report_1823",
+    "secondary-report_1824"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_940"
+        },
+        "allocation_usd": 62.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_941"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "baseline_unallocated_usd": 28.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_463",
+      "input_tokens": 5250,
+      "output_tokens": 480,
+      "estimated_cost_usd": 0.002868,
+      "latency_ms": 7926,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

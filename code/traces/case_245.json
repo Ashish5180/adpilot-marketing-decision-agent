@@ -1,0 +1,71 @@
+{
+  "case_id": "case_245",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_743",
+    "ad-limit_745",
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36",
+    "campaign_07",
+    "campaign_briefs/dailyobjects.md",
+    "case_245",
+    "dailyobjects.md",
+    "delivery_997",
+    "delivery_998",
+    "delivery_999",
+    "media/dailyobjects/stack-leatherette-camera-control-1737526587462512.mp4",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-01.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-02.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-04.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-05.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-06.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-07.jpg\nmedia/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-08.jpg",
+    "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+    "outcome-report_2048",
+    "outcome-report_2049",
+    "outcome-report_2050",
+    "outcome-report_2051",
+    "outcome-report_2052",
+    "outcome-report_2053",
+    "outcome-report_2054",
+    "scope_449",
+    "scope_450",
+    "secondary-report_1066",
+    "secondary-report_1067",
+    "secondary-report_1068"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "indivisible_single_block",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_449"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_245",
+      "input_tokens": 5396,
+      "output_tokens": 462,
+      "estimated_cost_usd": 0.0028976,
+      "latency_ms": 6608,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

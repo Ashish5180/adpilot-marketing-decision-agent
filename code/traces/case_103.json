@@ -1,0 +1,109 @@
+{
+  "case_id": "case_103",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_643",
+    "ad-limit_644",
+    "ad-limit_646",
+    "ad-limit_647",
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12",
+    "campaign_briefs/ramp.md",
+    "case_103",
+    "delivery_2008",
+    "delivery_2009",
+    "delivery_2010",
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "outcome-report_4218",
+    "outcome-report_4219",
+    "outcome-report_4220",
+    "outcome-report_4221",
+    "outcome-report_4222",
+    "outcome-report_4223",
+    "ramp.md",
+    "scope_1115",
+    "scope_1116",
+    "secondary-report_2071",
+    "secondary-report_2072",
+    "secondary-report_2073"
+  ],
+  "media_inspected": [
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1115"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_103",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_103",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_103",
+      "input_tokens": 6390,
+      "output_tokens": 526,
+      "estimated_cost_usd": 0.0033975999999999998,
+      "latency_ms": 8386,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_103",
+      "input_tokens": 5547,
+      "output_tokens": 790,
+      "estimated_cost_usd": 0.0034828000000000003,
+      "latency_ms": 27253,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Allocated (ad_54, scope_1115) violates active CTA requirement in ad-limit_647: ad CTA is 'learn more', required 'request a demo'."
+  ],
+  "error": null
+}

@@ -1,0 +1,88 @@
+{
+  "case_id": "case_52",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_52",
+    "ad-limit_703",
+    "ad-limit_704",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "amul.md",
+    "campaign_16",
+    "campaign_briefs/amul.md",
+    "case_52",
+    "delivery_621",
+    "delivery_622",
+    "delivery_623",
+    "delivery_624",
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "outcome-report_1297",
+    "outcome-report_1298",
+    "outcome-report_1299",
+    "outcome-report_1300",
+    "outcome-report_1301",
+    "outcome-report_1302",
+    "outcome-report_1303",
+    "outcome-report_1304",
+    "scope_191",
+    "scope_192",
+    "scope_193",
+    "secondary-report_714",
+    "secondary-report_715",
+    "secondary-report_716",
+    "secondary-report_717"
+  ],
+  "media_inspected": [
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_191"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_52",
+      "input_tokens": 1062,
+      "output_tokens": 348,
+      "estimated_cost_usd": 0.0009816000000000002,
+      "latency_ms": 5456,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_52",
+      "input_tokens": 7062,
+      "output_tokens": 1241,
+      "estimated_cost_usd": 0.0048104,
+      "latency_ms": 15374,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

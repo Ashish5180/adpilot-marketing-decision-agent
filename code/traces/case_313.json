@@ -1,0 +1,92 @@
+{
+  "case_id": "case_313",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_529",
+    "ad-limit_530",
+    "ad-limit_531",
+    "ad-limit_532",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "amazon.md",
+    "campaign_18",
+    "campaign_briefs/amazon.md",
+    "case_313",
+    "delivery_2404",
+    "delivery_2405",
+    "delivery_2406",
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "outcome-report_5043",
+    "outcome-report_5044",
+    "outcome-report_5045",
+    "outcome-report_5046",
+    "outcome-report_5047",
+    "outcome-report_5048",
+    "scope_1403",
+    "scope_1404",
+    "secondary-report_2415",
+    "secondary-report_2416",
+    "secondary-report_2417"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1403"
+        },
+        "allocation_usd": 95.0
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_1404"
+        },
+        "allocation_usd": 65.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_313",
+      "input_tokens": 5298,
+      "output_tokens": 697,
+      "estimated_cost_usd": 0.0032344000000000006,
+      "latency_ms": 9096,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_313",
+      "input_tokens": 4858,
+      "output_tokens": 1225,
+      "estimated_cost_usd": 0.0039032,
+      "latency_ms": 15549,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

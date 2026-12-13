@@ -1,0 +1,101 @@
+{
+  "case_id": "case_370",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_308",
+    "ad-limit_309",
+    "ad-limit_310",
+    "ad-limit_311",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "campaign_briefs/samsung.md",
+    "case_370",
+    "delivery_1668",
+    "delivery_1669",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_3506",
+    "outcome-report_3507",
+    "outcome-report_3508",
+    "outcome-report_3509",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "samsung.md",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "scope_883",
+    "scope_884",
+    "secondary-report_1737",
+    "secondary-report_1738",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_884"
+        },
+        "allocation_usd": 80.0
+      }
+    ],
+    "baseline_unallocated_usd": 80.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_370",
+      "input_tokens": 4767,
+      "output_tokens": 396,
+      "estimated_cost_usd": 0.0025404,
+      "latency_ms": 5603,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_370",
+      "input_tokens": 3813,
+      "output_tokens": 714,
+      "estimated_cost_usd": 0.0026676000000000004,
+      "latency_ms": 9695,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

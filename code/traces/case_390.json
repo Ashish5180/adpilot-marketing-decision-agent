@@ -1,0 +1,92 @@
+{
+  "case_id": "case_390",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_107",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25",
+    "campaign_briefs/jbl.md",
+    "case_390",
+    "delivery_1119",
+    "delivery_1120",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "jbl.md",
+    "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+    "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_2330",
+    "outcome-report_2331",
+    "outcome-report_2332",
+    "outcome-report_2333",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "scope_1117",
+    "scope_1254",
+    "scope_283",
+    "scope_284",
+    "scope_285",
+    "scope_286",
+    "scope_529",
+    "secondary-report_1188",
+    "secondary-report_1189"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_529"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "baseline_unallocated_usd": 75.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_390",
+      "input_tokens": 4476,
+      "output_tokens": 468,
+      "estimated_cost_usd": 0.0025392,
+      "latency_ms": 6056,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

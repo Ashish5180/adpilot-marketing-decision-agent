@@ -1,0 +1,79 @@
+{
+  "case_id": "case_453",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-18",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "campaign_briefs/puma.md",
+    "case_453",
+    "delivery_1163",
+    "delivery_1164",
+    "delivery_1165",
+    "media/puma/app-early-access-1829335934289583.jpg",
+    "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "outcome-report_2430",
+    "outcome-report_2431",
+    "outcome-report_2432",
+    "outcome-report_2433",
+    "outcome-report_2434",
+    "outcome-report_2435",
+    "puma.md",
+    "scope_558",
+    "scope_559",
+    "secondary-report_1232",
+    "secondary-report_1233",
+    "secondary-report_1234"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_558"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_453",
+      "input_tokens": 4559,
+      "output_tokens": 493,
+      "estimated_cost_usd": 0.0026124,
+      "latency_ms": 6553,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_453",
+      "input_tokens": 3725,
+      "output_tokens": 776,
+      "estimated_cost_usd": 0.0027316000000000003,
+      "latency_ms": 10652,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

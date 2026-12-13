@@ -1,0 +1,67 @@
+{
+  "case_id": "case_276",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "campaign_briefs/nvidia.md",
+    "case_276",
+    "delivery_2133",
+    "delivery_2134",
+    "delivery_2135",
+    "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "nvidia.md",
+    "outcome-report_4479",
+    "outcome-report_4480",
+    "outcome-report_4481",
+    "outcome-report_4482",
+    "outcome-report_4483",
+    "outcome-report_4484",
+    "scope_1204",
+    "scope_1205",
+    "secondary-report_2179",
+    "secondary-report_2180",
+    "secondary-report_2181"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1204"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_276",
+      "input_tokens": 4638,
+      "output_tokens": 364,
+      "estimated_cost_usd": 0.0024376,
+      "latency_ms": 4851,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

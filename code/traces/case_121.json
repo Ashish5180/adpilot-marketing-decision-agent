@@ -1,0 +1,95 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_57",
+    "ad-limit_58",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "campaign_briefs/nike.md",
+    "case_121",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "delivery_798",
+    "delivery_799",
+    "delivery_800",
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "media/nike/air-monarch-work-3422506447952881.jpg",
+    "nike.md",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1595",
+    "outcome-report_1596",
+    "outcome-report_1597",
+    "outcome-report_1598",
+    "outcome-report_1599",
+    "outcome-report_1600",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "scope_319",
+    "scope_320",
+    "secondary-report_867",
+    "secondary-report_868",
+    "secondary-report_869"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "allocation_usd": 52.0
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "allocation_usd": 70.0
+      }
+    ],
+    "baseline_unallocated_usd": 62.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_121",
+      "input_tokens": 5125,
+      "output_tokens": 660,
+      "estimated_cost_usd": 0.003106,
+      "latency_ms": 9064,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

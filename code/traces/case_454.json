@@ -1,0 +1,101 @@
+{
+  "case_id": "case_454",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_454",
+    "ad-limit_905",
+    "ad-limit_907",
+    "ad-limit_909",
+    "ad-limit_910",
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "apple.md",
+    "campaign_08",
+    "campaign_briefs/apple.md",
+    "case_454",
+    "delivery_2262",
+    "delivery_2263",
+    "delivery_2264",
+    "media/apple/android-trade-in-1059952120380116.jpg",
+    "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "outcome-report_4752",
+    "outcome-report_4753",
+    "outcome-report_4754",
+    "outcome-report_4755",
+    "outcome-report_4756",
+    "outcome-report_4757",
+    "outcome-report_5264",
+    "outcome-report_5265",
+    "scope_1299",
+    "scope_1300",
+    "secondary-report_2287",
+    "secondary-report_2288",
+    "secondary-report_2289"
+  ],
+  "media_inspected": [
+    "media/apple/android-trade-in-1059952120380116.jpg",
+    "media/apple/iphone-trade-in-1446205074020714.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_454",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_454",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_454",
+      "input_tokens": 6720,
+      "output_tokens": 1202,
+      "estimated_cost_usd": 0.0046112,
+      "latency_ms": 14771,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

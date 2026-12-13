@@ -1,0 +1,120 @@
+{
+  "case_id": "case_328",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_541",
+    "ad-limit_542",
+    "ad-limit_543",
+    "ad-limit_544",
+    "ad_117",
+    "ad_118",
+    "ad_119",
+    "ad_120",
+    "ad_121",
+    "ad_122",
+    "ad_181",
+    "ad_200",
+    "ad_201",
+    "campaign_25",
+    "campaign_briefs/jbl.md",
+    "case_328",
+    "delivery_2014",
+    "delivery_2203",
+    "delivery_2413",
+    "delivery_2414",
+    "delivery_2415",
+    "delivery_746",
+    "delivery_747",
+    "delivery_748",
+    "delivery_749",
+    "jbl.md",
+    "media/anker-soundcore/aeroclip-open-ear-lifestyle-preview-1018299103893792.jpg",
+    "media/anker-soundcore/aeroclip-reviewer-call-clarity-preview-2595000334340609.jpg",
+    "media/jbl/soundgear-sisters-getaway-1148597707925628.mp4",
+    "media/jbl/soundgear-sisters-training-1022795287549995.mp4",
+    "outcome-report_1093",
+    "outcome-report_1094",
+    "outcome-report_1095",
+    "outcome-report_1096",
+    "outcome-report_1097",
+    "outcome-report_1098",
+    "outcome-report_1099",
+    "outcome-report_1100",
+    "outcome-report_4231",
+    "outcome-report_4232",
+    "outcome-report_4628",
+    "outcome-report_4629",
+    "outcome-report_5061",
+    "outcome-report_5062",
+    "outcome-report_5063",
+    "outcome-report_5064",
+    "outcome-report_5065",
+    "outcome-report_5066",
+    "scope_1117",
+    "scope_1254",
+    "scope_1409",
+    "scope_1410",
+    "scope_283",
+    "scope_284",
+    "scope_285",
+    "scope_286",
+    "secondary-report_2424",
+    "secondary-report_2425",
+    "secondary-report_2426"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1409"
+        },
+        "allocation_usd": 90.0
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1410"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_328",
+      "input_tokens": 5557,
+      "output_tokens": 693,
+      "estimated_cost_usd": 0.0033316000000000005,
+      "latency_ms": 9003,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_328",
+      "input_tokens": 5127,
+      "output_tokens": 1247,
+      "estimated_cost_usd": 0.004046,
+      "latency_ms": 15626,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

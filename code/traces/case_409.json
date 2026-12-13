@@ -1,0 +1,104 @@
+{
+  "case_id": "case_409",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_409",
+    "ad-limit_893",
+    "ad-limit_895",
+    "ad-limit_897",
+    "ad-limit_898",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "campaign_briefs/ikea.md",
+    "case_409",
+    "delivery_2238",
+    "delivery_2239",
+    "delivery_2240",
+    "ikea.md",
+    "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "outcome-report_4702",
+    "outcome-report_4703",
+    "outcome-report_4704",
+    "outcome-report_4705",
+    "outcome-report_4706",
+    "outcome-report_4707",
+    "outcome-report_5260",
+    "outcome-report_5261",
+    "scope_1281",
+    "scope_1282",
+    "secondary-report_2266",
+    "secondary-report_2267",
+    "secondary-report_2268"
+  ],
+  "media_inspected": [
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "media/ikea/free-kit-family-context-1336231831609815.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1281"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_409",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_409",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_409",
+      "input_tokens": 6950,
+      "output_tokens": 967,
+      "estimated_cost_usd": 0.0043272,
+      "latency_ms": 14784,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

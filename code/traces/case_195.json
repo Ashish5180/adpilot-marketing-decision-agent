@@ -1,0 +1,92 @@
+{
+  "case_id": "case_195",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-05",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_505",
+    "ad-limit_506",
+    "ad-limit_507",
+    "ad-limit_508",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "campaign_briefs/hersheys.md",
+    "case_195",
+    "delivery_2387",
+    "delivery_2388",
+    "delivery_2389",
+    "hersheys.md",
+    "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "outcome-report_5009",
+    "outcome-report_5010",
+    "outcome-report_5011",
+    "outcome-report_5012",
+    "outcome-report_5013",
+    "outcome-report_5014",
+    "scope_1390",
+    "scope_1391",
+    "secondary-report_2398",
+    "secondary-report_2399",
+    "secondary-report_2400"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_1390"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_1391"
+        },
+        "allocation_usd": 90.0
+      }
+    ],
+    "baseline_unallocated_usd": 10.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_195",
+      "input_tokens": 5362,
+      "output_tokens": 659,
+      "estimated_cost_usd": 0.0031992,
+      "latency_ms": 9900,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_195",
+      "input_tokens": 4869,
+      "output_tokens": 1184,
+      "estimated_cost_usd": 0.003842,
+      "latency_ms": 14442,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

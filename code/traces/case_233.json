@@ -1,0 +1,78 @@
+{
+  "case_id": "case_233",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_30",
+    "ad-limit_31",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "att.md",
+    "campaign_06",
+    "campaign_briefs/att.md",
+    "case_233",
+    "delivery_771",
+    "delivery_772",
+    "delivery_773",
+    "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "outcome-report_1541",
+    "outcome-report_1542",
+    "outcome-report_1543",
+    "outcome-report_1544",
+    "outcome-report_1545",
+    "outcome-report_1546",
+    "scope_301",
+    "scope_302",
+    "secondary-report_840",
+    "secondary-report_841",
+    "secondary-report_842"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_301"
+        },
+        "allocation_usd": 96.0
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_302"
+        },
+        "allocation_usd": 75.0
+      }
+    ],
+    "baseline_unallocated_usd": 44.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_233",
+      "input_tokens": 5045,
+      "output_tokens": 746,
+      "estimated_cost_usd": 0.0032116000000000002,
+      "latency_ms": 9840,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

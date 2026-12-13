@@ -1,0 +1,82 @@
+{
+  "case_id": "case_362",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "apple.md",
+    "campaign_08",
+    "campaign_briefs/apple.md",
+    "case_362",
+    "delivery_1656",
+    "delivery_1657",
+    "delivery_1658",
+    "delivery_1659",
+    "delivery_1660",
+    "delivery_1661",
+    "media/apple/android-trade-in-1059952120380116.jpg",
+    "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "outcome-report_3482",
+    "outcome-report_3483",
+    "outcome-report_3484",
+    "outcome-report_3485",
+    "outcome-report_3486",
+    "outcome-report_3487",
+    "outcome-report_3488",
+    "outcome-report_3489",
+    "outcome-report_3490",
+    "outcome-report_3491",
+    "outcome-report_3492",
+    "outcome-report_3493",
+    "scope_874",
+    "scope_875",
+    "scope_876",
+    "secondary-report_1725",
+    "secondary-report_1726",
+    "secondary-report_1727",
+    "secondary-report_1728",
+    "secondary-report_1729",
+    "secondary-report_1730"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_37",
+        "scope": {
+          "scope_id": "scope_874"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_362",
+      "input_tokens": 5712,
+      "output_tokens": 472,
+      "estimated_cost_usd": 0.00304,
+      "latency_ms": 6059,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

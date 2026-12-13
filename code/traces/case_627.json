@@ -1,0 +1,94 @@
+{
+  "case_id": "case_627",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_627",
+    "ad-limit_833",
+    "ad-limit_835",
+    "ad-limit_837",
+    "ad-limit_838",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "campaign_briefs/github.md",
+    "case_627",
+    "delivery_2369",
+    "delivery_2370",
+    "delivery_2371",
+    "github.md",
+    "media/github/automate-release-notes-1123269653856922.mp4",
+    "media/github/one-patch-every-repo-1029248403561261.mp4",
+    "outcome-report_4973",
+    "outcome-report_4974",
+    "outcome-report_4975",
+    "outcome-report_4976",
+    "outcome-report_4977",
+    "outcome-report_4978",
+    "outcome-report_5240",
+    "outcome-report_5241",
+    "scope_1377",
+    "scope_1378",
+    "secondary-report_2380",
+    "secondary-report_2381",
+    "secondary-report_2382",
+    "video-segment_573",
+    "video-segment_574",
+    "video-segment_575",
+    "video-segment_576",
+    "video-segment_577",
+    "video-segment_578"
+  ],
+  "media_inspected": [
+    "media/github/automate-release-notes-1123269653856922.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1377"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_627",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_627",
+      "input_tokens": 11277,
+      "output_tokens": 1177,
+      "estimated_cost_usd": 0.006394,
+      "latency_ms": 14102,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

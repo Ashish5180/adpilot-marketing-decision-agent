@@ -1,0 +1,111 @@
+{
+  "case_id": "case_383",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_557",
+    "ad-limit_558",
+    "ad-limit_559",
+    "ad-limit_560",
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_88",
+    "ad_89",
+    "ad_90",
+    "ad_91",
+    "campaign_19",
+    "campaign_briefs/flipkart.md",
+    "case_383",
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_2422",
+    "delivery_2423",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737",
+    "flipkart.md",
+    "media/flipkart/apparel-first-order-2747340085716616.jpg",
+    "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+    "media/meesho/first-order-offer-953573607005202.jpg",
+    "media/meesho/returning-shopper-offer-1452758810354364.jpg",
+    "outcome-report_1069",
+    "outcome-report_1070",
+    "outcome-report_1071",
+    "outcome-report_1072",
+    "outcome-report_1073",
+    "outcome-report_1074",
+    "outcome-report_1075",
+    "outcome-report_1076",
+    "outcome-report_4169",
+    "outcome-report_4170",
+    "outcome-report_4594",
+    "outcome-report_4595",
+    "outcome-report_5079",
+    "outcome-report_5080",
+    "outcome-report_5081",
+    "outcome-report_5082",
+    "scope_1096",
+    "scope_1242",
+    "scope_1417",
+    "scope_1418",
+    "scope_271",
+    "scope_272",
+    "scope_273",
+    "scope_274",
+    "secondary-report_2433",
+    "secondary-report_2434",
+    "secondary-report_596",
+    "secondary-report_597",
+    "secondary-report_598",
+    "secondary-report_599"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1417"
+        },
+        "allocation_usd": 70.0
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1418"
+        },
+        "allocation_usd": 50.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_383",
+      "input_tokens": 4995,
+      "output_tokens": 638,
+      "estimated_cost_usd": 0.0030188000000000003,
+      "latency_ms": 7800,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

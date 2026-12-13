@@ -1,0 +1,87 @@
+{
+  "case_id": "case_288",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-15",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "att.md",
+    "campaign_06",
+    "campaign_briefs/att.md",
+    "case_288",
+    "delivery_2152",
+    "delivery_2153",
+    "delivery_2154",
+    "delivery_2155",
+    "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "outcome-report_4519",
+    "outcome-report_4520",
+    "outcome-report_4521",
+    "outcome-report_4522",
+    "outcome-report_4523",
+    "outcome-report_4524",
+    "outcome-report_4525",
+    "outcome-report_4526",
+    "outcome-report_4527",
+    "scope_1219",
+    "scope_1220",
+    "scope_1221",
+    "secondary-report_2194",
+    "secondary-report_2195",
+    "secondary-report_2196"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_1220"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_288",
+      "input_tokens": 5280,
+      "output_tokens": 554,
+      "estimated_cost_usd": 0.0029984,
+      "latency_ms": 7509,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_288",
+      "input_tokens": 4507,
+      "output_tokens": 841,
+      "estimated_cost_usd": 0.0031484000000000004,
+      "latency_ms": 11310,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

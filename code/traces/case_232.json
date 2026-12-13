@@ -1,0 +1,97 @@
+{
+  "case_id": "case_232",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_93",
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_105",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "campaign_22",
+    "campaign_briefs/chagee.md",
+    "case_232",
+    "chagee.md",
+    "delivery_740",
+    "delivery_741",
+    "delivery_983",
+    "delivery_984",
+    "delivery_985",
+    "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg",
+    "media/chagee/tiramisu-teas-1-1714832280077078-01.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-02.jpg\nmedia/chagee/tiramisu-teas-1-1714832280077078-03.jpg",
+    "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+    "media/chagee/tiramisu-teas-2-1891550318706123-01.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-02.jpg\nmedia/chagee/tiramisu-teas-2-1891550318706123-03.jpg",
+    "media/gong-cha-vietnam/mint-series-drinks-preview-1803877917548951.jpg",
+    "outcome-report_1081",
+    "outcome-report_1082",
+    "outcome-report_1083",
+    "outcome-report_1084",
+    "outcome-report_2015",
+    "outcome-report_2016",
+    "outcome-report_2017",
+    "outcome-report_2018",
+    "outcome-report_2020",
+    "outcome-report_2021",
+    "outcome-report_2022",
+    "scope_277",
+    "scope_278",
+    "scope_440",
+    "scope_441",
+    "secondary-report_1052",
+    "secondary-report_1053",
+    "secondary-report_1054",
+    "secondary-report_602",
+    "secondary-report_603"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "allocation_usd": 67.0
+      }
+    ],
+    "baseline_unallocated_usd": 68.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_232",
+      "input_tokens": 5120,
+      "output_tokens": 615,
+      "estimated_cost_usd": 0.003032,
+      "latency_ms": 9569,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_232",
+      "input_tokens": 4373,
+      "output_tokens": 964,
+      "estimated_cost_usd": 0.0032916000000000004,
+      "latency_ms": 11492,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

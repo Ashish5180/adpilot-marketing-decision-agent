@@ -1,0 +1,79 @@
+{
+  "case_id": "case_180",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-20",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "barnes-and-noble.md",
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md",
+    "case_180",
+    "delivery_940",
+    "delivery_941",
+    "delivery_942",
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "outcome-report_1918",
+    "outcome-report_1919",
+    "outcome-report_1920",
+    "outcome-report_1921",
+    "outcome-report_1922",
+    "outcome-report_1923",
+    "scope_411",
+    "scope_412",
+    "secondary-report_1009",
+    "secondary-report_1010",
+    "secondary-report_1011"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_411"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_180",
+      "input_tokens": 4605,
+      "output_tokens": 432,
+      "estimated_cost_usd": 0.0025331999999999998,
+      "latency_ms": 6497,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_180",
+      "input_tokens": 3711,
+      "output_tokens": 723,
+      "estimated_cost_usd": 0.0026412,
+      "latency_ms": 9813,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

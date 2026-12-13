@@ -1,0 +1,84 @@
+{
+  "case_id": "case_349",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "campaign_briefs/postman.md",
+    "case_349",
+    "delivery_1086",
+    "delivery_1087",
+    "delivery_1088",
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "media/postman/api-platform-guide-908447204974668.jpg",
+    "outcome-report_2255",
+    "outcome-report_2256",
+    "outcome-report_2257",
+    "outcome-report_2258",
+    "outcome-report_2260",
+    "outcome-report_2261",
+    "postman.md",
+    "scope_507",
+    "scope_508",
+    "secondary-report_1155",
+    "secondary-report_1156",
+    "secondary-report_1157",
+    "secondary-report_2501",
+    "secondary-report_2502"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_25",
+        "scope": {
+          "scope_id": "scope_507"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_349",
+      "input_tokens": 4698,
+      "output_tokens": 436,
+      "estimated_cost_usd": 0.0025768,
+      "latency_ms": 6539,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_349",
+      "input_tokens": 3794,
+      "output_tokens": 770,
+      "estimated_cost_usd": 0.0027496000000000005,
+      "latency_ms": 11167,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

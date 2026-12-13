@@ -1,0 +1,71 @@
+{
+  "case_id": "case_406",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_108",
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "campaign_briefs/lovable.md",
+    "case_406",
+    "delivery_1127",
+    "delivery_1128",
+    "delivery_1129",
+    "lovable.md",
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+    "outcome-report_2347",
+    "outcome-report_2348",
+    "outcome-report_2349",
+    "outcome-report_2350",
+    "outcome-report_2352",
+    "outcome-report_2353",
+    "outcome-report_2354",
+    "scope_534",
+    "scope_535",
+    "secondary-report_1196",
+    "secondary-report_1197",
+    "secondary-report_1198"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "allocation_usd": 72.0
+      }
+    ],
+    "baseline_unallocated_usd": 73.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_406",
+      "input_tokens": 4798,
+      "output_tokens": 829,
+      "estimated_cost_usd": 0.0032456000000000004,
+      "latency_ms": 11863,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

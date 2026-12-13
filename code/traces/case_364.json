@@ -1,0 +1,84 @@
+{
+  "case_id": "case_364",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "bose.md",
+    "campaign_26",
+    "campaign_briefs/bose.md",
+    "case_364",
+    "delivery_2204",
+    "delivery_2205",
+    "delivery_2206",
+    "delivery_2207",
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "outcome-report_4630",
+    "outcome-report_4631",
+    "outcome-report_4632",
+    "outcome-report_4633",
+    "outcome-report_4634",
+    "outcome-report_4635",
+    "outcome-report_4636",
+    "outcome-report_4637",
+    "outcome-report_4638",
+    "scope_1257",
+    "scope_1258",
+    "scope_1259",
+    "secondary-report_2236",
+    "secondary-report_2237",
+    "secondary-report_2238"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_1258"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_364",
+      "input_tokens": 5203,
+      "output_tokens": 466,
+      "estimated_cost_usd": 0.0028268,
+      "latency_ms": 6190,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_364",
+      "input_tokens": 4322,
+      "output_tokens": 797,
+      "estimated_cost_usd": 0.003004,
+      "latency_ms": 11111,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

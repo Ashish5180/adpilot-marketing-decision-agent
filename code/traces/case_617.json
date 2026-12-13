@@ -1,0 +1,86 @@
+{
+  "case_id": "case_617",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-24",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_469",
+    "ad-limit_470",
+    "ad-limit_471",
+    "ad-limit_472",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "campaign_briefs/nike.md",
+    "case_617",
+    "delivery_1940",
+    "delivery_1941",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739",
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "media/nike/air-monarch-work-3422506447952881.jpg",
+    "nike.md",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_4077",
+    "outcome-report_4078",
+    "outcome-report_4079",
+    "outcome-report_4080",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "scope_1066",
+    "scope_1067",
+    "scope_1091",
+    "scope_1270",
+    "scope_275",
+    "scope_276",
+    "secondary-report_2009",
+    "secondary-report_2010"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_1066"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_617",
+      "input_tokens": 4673,
+      "output_tokens": 555,
+      "estimated_cost_usd": 0.0027572,
+      "latency_ms": 6999,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

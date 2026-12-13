@@ -1,0 +1,92 @@
+{
+  "case_id": "case_477",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_719",
+    "ad-limit_720",
+    "ad-limit_721",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "campaign_briefs/starbucks.md",
+    "case_477",
+    "delivery_1178",
+    "delivery_1179",
+    "delivery_1180",
+    "delivery_2218",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_2461",
+    "outcome-report_2462",
+    "outcome-report_2463",
+    "outcome-report_2464",
+    "outcome-report_2466",
+    "outcome-report_2467",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1265",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "scope_568",
+    "scope_569",
+    "secondary-report_1247",
+    "secondary-report_1248",
+    "secondary-report_1249",
+    "secondary-report_586",
+    "secondary-report_587",
+    "starbucks.md"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "indivisible_single_block",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_568"
+        },
+        "allocation_usd": 116.0
+      }
+    ],
+    "baseline_unallocated_usd": 14.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_477",
+      "input_tokens": 5232,
+      "output_tokens": 544,
+      "estimated_cost_usd": 0.0029632000000000005,
+      "latency_ms": 7042,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

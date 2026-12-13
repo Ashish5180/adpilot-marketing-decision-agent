@@ -1,0 +1,81 @@
+{
+  "case_id": "case_111",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-15",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "campaign_briefs/github.md",
+    "case_111",
+    "delivery_877",
+    "delivery_878",
+    "delivery_879",
+    "github.md",
+    "media/github/automate-release-notes-1123269653856922.mp4",
+    "media/github/one-patch-every-repo-1029248403561261.mp4",
+    "outcome-report_1773",
+    "outcome-report_1774",
+    "outcome-report_1775",
+    "outcome-report_1776",
+    "outcome-report_1777",
+    "outcome-report_1778",
+    "scope_370",
+    "scope_371",
+    "secondary-report_946",
+    "secondary-report_947",
+    "secondary-report_948"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_370"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_111",
+      "input_tokens": 4599,
+      "output_tokens": 454,
+      "estimated_cost_usd": 0.002566,
+      "latency_ms": 5818,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_111",
+      "input_tokens": 3703,
+      "output_tokens": 772,
+      "estimated_cost_usd": 0.0027164,
+      "latency_ms": 10463,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

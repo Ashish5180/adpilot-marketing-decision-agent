@@ -1,0 +1,128 @@
+{
+  "case_id": "case_601",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "campaign_briefs/starbucks.md",
+    "case_601",
+    "delivery_2218",
+    "delivery_2345",
+    "delivery_2346",
+    "delivery_2347",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4923",
+    "outcome-report_4924",
+    "outcome-report_4925",
+    "outcome-report_4926",
+    "outcome-report_4927",
+    "outcome-report_4928",
+    "outcome-report_4929",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1265",
+    "scope_1360",
+    "scope_1361",
+    "scope_1362",
+    "scope_261",
+    "scope_262",
+    "secondary-report_2359",
+    "secondary-report_2360",
+    "secondary-report_2361",
+    "secondary-report_586",
+    "secondary-report_587",
+    "starbucks.md"
+  ],
+  "media_inspected": [
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1361"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_601",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_601",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_601",
+      "input_tokens": 7617,
+      "output_tokens": 565,
+      "estimated_cost_usd": 0.0039508,
+      "latency_ms": 8084,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_601",
+      "input_tokens": 6830,
+      "output_tokens": 934,
+      "estimated_cost_usd": 0.0042264,
+      "latency_ms": 11198,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'peer_evidence'."
+  ],
+  "error": null
+}

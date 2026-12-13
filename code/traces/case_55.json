@@ -1,0 +1,83 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_72",
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49",
+    "campaign_10",
+    "campaign_briefs/nvidia.md",
+    "case_55",
+    "delivery_828",
+    "delivery_829",
+    "delivery_830",
+    "media/nvidia/ai-factory-build-1713723466935127.jpg",
+    "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+    "nvidia.md",
+    "outcome-report_1657",
+    "outcome-report_1658",
+    "outcome-report_1659",
+    "outcome-report_1660",
+    "outcome-report_1661",
+    "outcome-report_1662",
+    "outcome-report_1663",
+    "outcome-report_1664",
+    "scope_338",
+    "scope_339",
+    "secondary-report_897",
+    "secondary-report_898",
+    "secondary-report_899"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "allocation_usd": 60.0
+      }
+    ],
+    "baseline_unallocated_usd": 60.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_55",
+      "input_tokens": 4821,
+      "output_tokens": 516,
+      "estimated_cost_usd": 0.002754,
+      "latency_ms": 7230,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_55",
+      "input_tokens": 4159,
+      "output_tokens": 690,
+      "estimated_cost_usd": 0.0027676000000000003,
+      "latency_ms": 9862,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Request explicitly asks to propose/design a follow-up test, but comparisons_json has no status='proposed' entry."
+  ],
+  "error": null
+}

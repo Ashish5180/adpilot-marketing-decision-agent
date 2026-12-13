@@ -1,0 +1,106 @@
+{
+  "case_id": "case_397",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_397",
+    "ad-limit_869",
+    "ad-limit_871",
+    "ad-limit_873",
+    "ad-limit_874",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "campaign_briefs/hersheys.md",
+    "case_397",
+    "delivery_2232",
+    "delivery_2233",
+    "delivery_2234",
+    "hersheys.md",
+    "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "outcome-report_4690",
+    "outcome-report_4691",
+    "outcome-report_4692",
+    "outcome-report_4693",
+    "outcome-report_4694",
+    "outcome-report_4695",
+    "outcome-report_5252",
+    "outcome-report_5253",
+    "scope_1277",
+    "scope_1278",
+    "secondary-report_2260",
+    "secondary-report_2261",
+    "secondary-report_2262",
+    "video-segment_609",
+    "video-segment_610",
+    "video-segment_611",
+    "video-segment_612",
+    "video-segment_613",
+    "video-segment_614"
+  ],
+  "media_inspected": [
+    "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "media/hersheys/creme-bars-6s-1071196952278470.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_208",
+        "scope": {
+          "scope_id": "scope_1277"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_397",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_397",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_397",
+      "input_tokens": 9899,
+      "output_tokens": 1022,
+      "estimated_cost_usd": 0.0055948000000000005,
+      "latency_ms": 14955,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

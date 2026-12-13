@@ -1,0 +1,87 @@
+{
+  "case_id": "case_457",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_457",
+    "ad-limit_705",
+    "ad-limit_706",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "amul.md",
+    "campaign_16",
+    "campaign_briefs/amul.md",
+    "case_457",
+    "delivery_617",
+    "delivery_618",
+    "delivery_619",
+    "delivery_620",
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "outcome-report_1289",
+    "outcome-report_1290",
+    "outcome-report_1291",
+    "outcome-report_1292",
+    "outcome-report_1293",
+    "outcome-report_1294",
+    "outcome-report_1295",
+    "outcome-report_1296",
+    "scope_189",
+    "scope_190",
+    "secondary-report_710",
+    "secondary-report_711",
+    "secondary-report_712",
+    "secondary-report_713"
+  ],
+  "media_inspected": [
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_167",
+        "scope": {
+          "scope_id": "scope_189"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_457",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_457",
+      "input_tokens": 7082,
+      "output_tokens": 940,
+      "estimated_cost_usd": 0.0043368,
+      "latency_ms": 11002,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

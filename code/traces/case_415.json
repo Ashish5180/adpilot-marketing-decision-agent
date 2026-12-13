@@ -1,0 +1,67 @@
+{
+  "case_id": "case_415",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-19",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_415",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "campaign_briefs/red-bull.md",
+    "case_415",
+    "delivery_611",
+    "delivery_612",
+    "delivery_613",
+    "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "outcome-report_1277",
+    "outcome-report_1278",
+    "outcome-report_1279",
+    "outcome-report_1280",
+    "outcome-report_1281",
+    "outcome-report_1282",
+    "red-bull.md",
+    "scope_185",
+    "scope_186",
+    "secondary-report_703",
+    "secondary-report_704",
+    "secondary-report_705"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_166",
+        "scope": {
+          "scope_id": "scope_185"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_415",
+      "input_tokens": 5393,
+      "output_tokens": 764,
+      "estimated_cost_usd": 0.0033796000000000004,
+      "latency_ms": 10673,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

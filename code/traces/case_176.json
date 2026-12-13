@@ -1,0 +1,126 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "campaign_briefs/samsung.md",
+    "case_176",
+    "delivery_2061",
+    "delivery_2062",
+    "delivery_2063",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4330",
+    "outcome-report_4331",
+    "outcome-report_4332",
+    "outcome-report_4333",
+    "outcome-report_4334",
+    "outcome-report_4335",
+    "outcome-report_4336",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "samsung.md",
+    "scope_1153",
+    "scope_1154",
+    "scope_1155",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "secondary-report_2116",
+    "secondary-report_2117",
+    "secondary-report_2118",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "media_inspected": [
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_176",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_176",
+      "input_tokens": 2385,
+      "output_tokens": 733,
+      "estimated_cost_usd": 0.0021268000000000003,
+      "latency_ms": 8992,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_176",
+      "input_tokens": 1763,
+      "output_tokens": 242,
+      "estimated_cost_usd": 0.0010924,
+      "latency_ms": 3372,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_176",
+      "input_tokens": 8349,
+      "output_tokens": 565,
+      "estimated_cost_usd": 0.0042436,
+      "latency_ms": 8831,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

@@ -1,0 +1,79 @@
+{
+  "case_id": "case_243",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "bose.md",
+    "campaign_26",
+    "campaign_briefs/bose.md",
+    "case_243",
+    "delivery_994",
+    "delivery_995",
+    "delivery_996",
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "outcome-report_2042",
+    "outcome-report_2043",
+    "outcome-report_2044",
+    "outcome-report_2045",
+    "outcome-report_2046",
+    "outcome-report_2047",
+    "scope_447",
+    "scope_448",
+    "secondary-report_1063",
+    "secondary-report_1064",
+    "secondary-report_1065"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_447"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_243",
+      "input_tokens": 4519,
+      "output_tokens": 446,
+      "estimated_cost_usd": 0.0025212000000000004,
+      "latency_ms": 7897,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_243",
+      "input_tokens": 3636,
+      "output_tokens": 738,
+      "estimated_cost_usd": 0.0026352,
+      "latency_ms": 9117,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

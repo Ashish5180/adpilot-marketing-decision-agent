@@ -1,0 +1,74 @@
+{
+  "case_id": "case_58",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-28",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_58",
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184",
+    "campaign_28",
+    "campaign_briefs/linkedin.md",
+    "case_58",
+    "delivery_697",
+    "delivery_698",
+    "delivery_699",
+    "delivery_700",
+    "linkedin.md",
+    "media/linkedin/designed-to-work-1117316390974202.jpg",
+    "media/linkedin/views-without-conversions-1132163459198338.jpg",
+    "outcome-report_1449",
+    "outcome-report_1450",
+    "outcome-report_1451",
+    "outcome-report_1452",
+    "outcome-report_1453",
+    "outcome-report_1454",
+    "outcome-report_1455",
+    "outcome-report_1456",
+    "outcome-report_5213",
+    "outcome-report_5215",
+    "scope_241",
+    "scope_242",
+    "scope_243",
+    "secondary-report_795",
+    "secondary-report_796",
+    "secondary-report_797",
+    "secondary-report_798"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_241"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_58",
+      "input_tokens": 6101,
+      "output_tokens": 819,
+      "estimated_cost_usd": 0.0037508000000000003,
+      "latency_ms": 10007,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

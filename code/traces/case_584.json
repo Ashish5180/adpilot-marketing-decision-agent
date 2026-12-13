@@ -1,0 +1,98 @@
+{
+  "case_id": "case_584",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_456",
+    "ad-limit_457",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "campaign_briefs/samsung.md",
+    "case_584",
+    "delivery_1882",
+    "delivery_1883",
+    "delivery_1884",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_3956",
+    "outcome-report_3957",
+    "outcome-report_3958",
+    "outcome-report_3959",
+    "outcome-report_3960",
+    "outcome-report_3961",
+    "outcome-report_3962",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "samsung.md",
+    "scope_1033",
+    "scope_1034",
+    "scope_1153",
+    "scope_1209",
+    "scope_265",
+    "scope_266",
+    "secondary-report_1951",
+    "secondary-report_1952",
+    "secondary-report_1953",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1033"
+        },
+        "allocation_usd": 80.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1034"
+        },
+        "allocation_usd": 35.0
+      }
+    ],
+    "baseline_unallocated_usd": 45.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_584",
+      "input_tokens": 5306,
+      "output_tokens": 525,
+      "estimated_cost_usd": 0.0029624,
+      "latency_ms": 9782,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

@@ -1,0 +1,72 @@
+{
+  "case_id": "case_350",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "amazon.md",
+    "campaign_18",
+    "campaign_briefs/amazon.md",
+    "case_350",
+    "delivery_2192",
+    "delivery_2193",
+    "delivery_2194",
+    "delivery_2195",
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "outcome-report_4605",
+    "outcome-report_4606",
+    "outcome-report_4607",
+    "outcome-report_4608",
+    "outcome-report_4609",
+    "outcome-report_4610",
+    "outcome-report_4611",
+    "outcome-report_4612",
+    "scope_1248",
+    "scope_1249",
+    "scope_1250",
+    "secondary-report_2227",
+    "secondary-report_2228",
+    "secondary-report_2229"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_1249"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_350",
+      "input_tokens": 5095,
+      "output_tokens": 464,
+      "estimated_cost_usd": 0.0027804,
+      "latency_ms": 6208,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

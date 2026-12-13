@@ -1,0 +1,71 @@
+{
+  "case_id": "case_518",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_764",
+    "ad-limit_766",
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209",
+    "campaign_27",
+    "campaign_briefs/hersheys.md",
+    "case_518",
+    "delivery_1218",
+    "delivery_1219",
+    "delivery_1220",
+    "hersheys.md",
+    "media/hersheys/creme-bars-15s-1419606686685883.mp4",
+    "media/hersheys/creme-bars-6s-1071196952278470.mp4",
+    "outcome-report_2547",
+    "outcome-report_2548",
+    "outcome-report_2549",
+    "outcome-report_2550",
+    "outcome-report_2551",
+    "outcome-report_2552",
+    "outcome-report_2553",
+    "scope_594",
+    "scope_595",
+    "secondary-report_1287",
+    "secondary-report_1288",
+    "secondary-report_1289"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "indivisible_single_block",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_518",
+      "input_tokens": 5097,
+      "output_tokens": 500,
+      "estimated_cost_usd": 0.0028388000000000003,
+      "latency_ms": 6041,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

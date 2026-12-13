@@ -1,0 +1,94 @@
+{
+  "case_id": "case_50",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-27",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_09",
+    "ad-limit_10",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "campaign_briefs/ikea.md",
+    "case_50",
+    "delivery_750",
+    "delivery_751",
+    "delivery_752",
+    "ikea.md",
+    "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "outcome-report_1499",
+    "outcome-report_1500",
+    "outcome-report_1501",
+    "outcome-report_1502",
+    "outcome-report_1503",
+    "outcome-report_1504",
+    "scope_287",
+    "scope_288",
+    "secondary-report_819",
+    "secondary-report_820",
+    "secondary-report_821"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_287"
+        },
+        "allocation_usd": 47.0
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_288"
+        },
+        "allocation_usd": 68.0
+      }
+    ],
+    "baseline_unallocated_usd": 51.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_50",
+      "input_tokens": 5128,
+      "output_tokens": 391,
+      "estimated_cost_usd": 0.0026768,
+      "latency_ms": 5607,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_50",
+      "input_tokens": 4529,
+      "output_tokens": 580,
+      "estimated_cost_usd": 0.0027396000000000005,
+      "latency_ms": 8270,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Request/active limits give test pricing or inventory slots, but no status='proposed' comparison was provided."
+  ],
+  "error": null
+}

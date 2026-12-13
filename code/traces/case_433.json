@@ -1,0 +1,89 @@
+{
+  "case_id": "case_433",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_697",
+    "ad-limit_698",
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "campaign_briefs/postman.md",
+    "case_433",
+    "delivery_715",
+    "delivery_716",
+    "delivery_717",
+    "delivery_718",
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "media/postman/api-platform-guide-908447204974668.jpg",
+    "outcome-report_1485",
+    "outcome-report_1486",
+    "outcome-report_1487",
+    "outcome-report_1488",
+    "outcome-report_1489",
+    "outcome-report_1490",
+    "outcome-report_1491",
+    "outcome-report_1492",
+    "postman.md",
+    "scope_253",
+    "scope_254",
+    "scope_255",
+    "scope_256",
+    "secondary-report_813",
+    "secondary-report_814",
+    "secondary-report_815"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_253"
+        },
+        "allocation_usd": 110.0
+      }
+    ],
+    "baseline_unallocated_usd": 30.0,
+    "num_decision_metrics": 1,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_433",
+      "input_tokens": 5556,
+      "output_tokens": 463,
+      "estimated_cost_usd": 0.0029632000000000005,
+      "latency_ms": 7293,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_433",
+      "input_tokens": 4696,
+      "output_tokens": 674,
+      "estimated_cost_usd": 0.0029568000000000003,
+      "latency_ms": 9698,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Request explicitly asks to propose/design a follow-up test, but comparisons_json has no status='proposed' entry.; Request/active limits give test pricing or inventory slots, but no status='proposed' comparison was provided."
+  ],
+  "error": null
+}

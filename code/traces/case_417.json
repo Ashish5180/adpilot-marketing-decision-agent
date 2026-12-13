@@ -1,0 +1,82 @@
+{
+  "case_id": "case_417",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-22",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27",
+    "campaign_05",
+    "campaign_briefs/postman.md",
+    "case_417",
+    "delivery_1136",
+    "delivery_1137",
+    "delivery_1138",
+    "media/postman/api-platform-finserv-guide-4126846444292440.jpg",
+    "media/postman/api-platform-guide-908447204974668.jpg",
+    "outcome-report_2367",
+    "outcome-report_2368",
+    "outcome-report_2369",
+    "outcome-report_2370",
+    "outcome-report_2371",
+    "outcome-report_2372",
+    "postman.md",
+    "scope_540",
+    "scope_541",
+    "secondary-report_1205",
+    "secondary-report_1206",
+    "secondary-report_1207"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_24",
+        "scope": {
+          "scope_id": "scope_540"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_417",
+      "input_tokens": 4570,
+      "output_tokens": 469,
+      "estimated_cost_usd": 0.0025784000000000002,
+      "latency_ms": 7374,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_417",
+      "input_tokens": 3712,
+      "output_tokens": 754,
+      "estimated_cost_usd": 0.0026912000000000004,
+      "latency_ms": 10015,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

@@ -1,0 +1,92 @@
+{
+  "case_id": "case_183",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-19",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "barnes-and-noble.md",
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md",
+    "case_183",
+    "delivery_1461",
+    "delivery_1462",
+    "delivery_1463",
+    "delivery_1464",
+    "delivery_1465",
+    "delivery_1466",
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "outcome-report_3073",
+    "outcome-report_3074",
+    "outcome-report_3075",
+    "outcome-report_3076",
+    "outcome-report_3077",
+    "outcome-report_3078",
+    "outcome-report_3079",
+    "outcome-report_3080",
+    "outcome-report_3081",
+    "outcome-report_3082",
+    "outcome-report_3083",
+    "outcome-report_3084",
+    "scope_749",
+    "scope_750",
+    "scope_751",
+    "secondary-report_1530",
+    "secondary-report_1531",
+    "secondary-report_1532",
+    "secondary-report_1533",
+    "secondary-report_1534",
+    "secondary-report_1535"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_749"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 4,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_183",
+      "input_tokens": 6244,
+      "output_tokens": 496,
+      "estimated_cost_usd": 0.0032912,
+      "latency_ms": 6941,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_183",
+      "input_tokens": 5736,
+      "output_tokens": 1165,
+      "estimated_cost_usd": 0.0041584,
+      "latency_ms": 15063,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

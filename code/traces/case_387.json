@@ -1,0 +1,94 @@
+{
+  "case_id": "case_387",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-04",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "amazon.md",
+    "campaign_18",
+    "campaign_briefs/amazon.md",
+    "case_387",
+    "delivery_1681",
+    "delivery_1682",
+    "delivery_1683",
+    "delivery_1684",
+    "delivery_1685",
+    "delivery_1686",
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "outcome-report_3533",
+    "outcome-report_3534",
+    "outcome-report_3535",
+    "outcome-report_3536",
+    "outcome-report_3537",
+    "outcome-report_3538",
+    "outcome-report_3539",
+    "outcome-report_3540",
+    "outcome-report_3541",
+    "outcome-report_3542",
+    "outcome-report_3543",
+    "outcome-report_3544",
+    "scope_892",
+    "scope_893",
+    "scope_894",
+    "secondary-report_1750",
+    "secondary-report_1751",
+    "secondary-report_1752",
+    "secondary-report_1753",
+    "secondary-report_1754",
+    "secondary-report_1755"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_892"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_387",
+      "input_tokens": 5722,
+      "output_tokens": 359,
+      "estimated_cost_usd": 0.0028632,
+      "latency_ms": 4690,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_387",
+      "input_tokens": 4727,
+      "output_tokens": 664,
+      "estimated_cost_usd": 0.0029532000000000004,
+      "latency_ms": 8553,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

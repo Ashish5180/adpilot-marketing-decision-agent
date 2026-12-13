@@ -1,0 +1,86 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_639",
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74",
+    "amul.md",
+    "campaign_16",
+    "campaign_briefs/amul.md",
+    "case_639",
+    "delivery_2472",
+    "delivery_2473",
+    "delivery_2474",
+    "delivery_2475",
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg",
+    "media/amul/parbhani-parlour-1705825387657865.jpg",
+    "outcome-report_5179",
+    "outcome-report_5180",
+    "outcome-report_5181",
+    "outcome-report_5182",
+    "outcome-report_5183",
+    "outcome-report_5184",
+    "outcome-report_5185",
+    "outcome-report_5186",
+    "scope_1455",
+    "scope_1456",
+    "scope_1457",
+    "secondary-report_2483",
+    "secondary-report_2484",
+    "secondary-report_2485",
+    "secondary-report_2486"
+  ],
+  "media_inspected": [
+    "media/amul/nashik-scooping-parlour-1931441694681199.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "allocation_usd": 150.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_639",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_639",
+      "input_tokens": 6899,
+      "output_tokens": 878,
+      "estimated_cost_usd": 0.0041644,
+      "latency_ms": 10289,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

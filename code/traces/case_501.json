@@ -1,0 +1,68 @@
+{
+  "case_id": "case_501",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_501",
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66",
+    "campaign_14",
+    "campaign_briefs/draftkings.md",
+    "case_501",
+    "delivery_605",
+    "delivery_606",
+    "delivery_607",
+    "draftkings.md",
+    "media/draftkings/battle-royale-app-1697032385453118.jpg",
+    "media/draftkings/football-season-app-1321092556798997.jpg",
+    "outcome-report_1265",
+    "outcome-report_1266",
+    "outcome-report_1267",
+    "outcome-report_1268",
+    "outcome-report_1269",
+    "outcome-report_1270",
+    "scope_181",
+    "scope_182",
+    "secondary-report_697",
+    "secondary-report_698",
+    "secondary-report_699"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_181"
+        },
+        "allocation_usd": 140.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_501",
+      "input_tokens": 5413,
+      "output_tokens": 606,
+      "estimated_cost_usd": 0.0031348,
+      "latency_ms": 7878,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

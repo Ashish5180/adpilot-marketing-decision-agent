@@ -1,0 +1,66 @@
+{
+  "case_id": "case_480",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-08",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_378",
+    "ad-limit_379",
+    "ad-limit_380",
+    "ad-limit_381",
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62",
+    "campaign_13",
+    "campaign_briefs/fanout.md",
+    "case_480",
+    "delivery_1773",
+    "delivery_1774",
+    "fanout.md",
+    "outcome-report_3725",
+    "outcome-report_3726",
+    "outcome-report_3727",
+    "outcome-report_3728",
+    "scope_955",
+    "scope_956",
+    "secondary-report_1842",
+    "secondary-report_1843"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_955"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_480",
+      "input_tokens": 4430,
+      "output_tokens": 502,
+      "estimated_cost_usd": 0.0025751999999999997,
+      "latency_ms": 6787,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

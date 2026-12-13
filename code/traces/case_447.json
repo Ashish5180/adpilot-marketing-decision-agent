@@ -1,0 +1,98 @@
+{
+  "case_id": "case_447",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "campaign_briefs/ikea.md",
+    "case_447",
+    "delivery_1733",
+    "delivery_1734",
+    "delivery_1735",
+    "delivery_1736",
+    "delivery_1737",
+    "delivery_1738",
+    "ikea.md",
+    "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "outcome-report_3643",
+    "outcome-report_3644",
+    "outcome-report_3645",
+    "outcome-report_3646",
+    "outcome-report_3647",
+    "outcome-report_3648",
+    "outcome-report_3649",
+    "outcome-report_3650",
+    "outcome-report_3651",
+    "outcome-report_3652",
+    "outcome-report_3653",
+    "outcome-report_3654",
+    "scope_929",
+    "scope_930",
+    "scope_931",
+    "secondary-report_1802",
+    "secondary-report_1803",
+    "secondary-report_1804",
+    "secondary-report_1805",
+    "secondary-report_1806",
+    "secondary-report_1807"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_930"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_447",
+      "input_tokens": 5781,
+      "output_tokens": 411,
+      "estimated_cost_usd": 0.00297,
+      "latency_ms": 5780,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_447",
+      "input_tokens": 4846,
+      "output_tokens": 734,
+      "estimated_cost_usd": 0.0031128,
+      "latency_ms": 9579,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

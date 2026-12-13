@@ -1,0 +1,90 @@
+{
+  "case_id": "case_402",
+  "campaign_id": "campaign_15",
+  "as_of": "2026-12-16",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_573",
+    "ad-limit_574",
+    "ad-limit_575",
+    "ad-limit_576",
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70",
+    "campaign_15",
+    "campaign_briefs/red-bull.md",
+    "case_402",
+    "delivery_2430",
+    "delivery_2431",
+    "delivery_2432",
+    "media/red-bull/festive-plans-1-1141689365129194.mp4",
+    "media/red-bull/festive-plans-2-4732549503647523.mp4",
+    "outcome-report_5095",
+    "outcome-report_5096",
+    "outcome-report_5097",
+    "outcome-report_5098",
+    "outcome-report_5099",
+    "outcome-report_5100",
+    "red-bull.md",
+    "scope_1425",
+    "scope_1426",
+    "secondary-report_2441",
+    "secondary-report_2442",
+    "secondary-report_2443"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_67",
+        "scope": {
+          "scope_id": "scope_1425"
+        },
+        "allocation_usd": 52.0
+      },
+      {
+        "ad_variant_id": "ad_68",
+        "scope": {
+          "scope_id": "scope_1426"
+        },
+        "allocation_usd": 83.0
+      }
+    ],
+    "baseline_unallocated_usd": 10.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_402",
+      "input_tokens": 5304,
+      "output_tokens": 644,
+      "estimated_cost_usd": 0.003152,
+      "latency_ms": 9942,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_402",
+      "input_tokens": 4817,
+      "output_tokens": 1133,
+      "estimated_cost_usd": 0.0037396000000000005,
+      "latency_ms": 13603,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

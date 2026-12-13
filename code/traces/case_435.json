@@ -1,0 +1,106 @@
+{
+  "case_id": "case_435",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_435",
+    "ad-limit_941",
+    "ad-limit_943",
+    "ad-limit_945",
+    "ad-limit_946",
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "amazon.md",
+    "campaign_18",
+    "campaign_briefs/amazon.md",
+    "case_435",
+    "delivery_2249",
+    "delivery_2250",
+    "delivery_2251",
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "outcome-report_4726",
+    "outcome-report_4727",
+    "outcome-report_4728",
+    "outcome-report_4729",
+    "outcome-report_4730",
+    "outcome-report_4731",
+    "outcome-report_5276",
+    "outcome-report_5277",
+    "scope_1289",
+    "scope_1290",
+    "secondary-report_2275",
+    "secondary-report_2276",
+    "secondary-report_2277",
+    "video-segment_621",
+    "video-segment_622",
+    "video-segment_623",
+    "video-segment_624",
+    "video-segment_625",
+    "video-segment_626"
+  ],
+  "media_inspected": [
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1289"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_435",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_435",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_435",
+      "input_tokens": 9462,
+      "output_tokens": 973,
+      "estimated_cost_usd": 0.0053416,
+      "latency_ms": 13450,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

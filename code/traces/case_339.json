@@ -1,0 +1,79 @@
+{
+  "case_id": "case_339",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-18",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53",
+    "barnes-and-noble.md",
+    "campaign_11",
+    "campaign_briefs/barnes-and-noble.md",
+    "case_339",
+    "delivery_1072",
+    "delivery_1073",
+    "delivery_1074",
+    "media/barnes-and-noble/calico-critters-country-home-1589523562945412.mp4",
+    "media/barnes-and-noble/calico-critters-cozy-cottage-1540755104503237.mp4",
+    "outcome-report_2222",
+    "outcome-report_2223",
+    "outcome-report_2224",
+    "outcome-report_2225",
+    "outcome-report_2227",
+    "outcome-report_2228",
+    "scope_498",
+    "scope_499",
+    "secondary-report_1141",
+    "secondary-report_1142",
+    "secondary-report_1143"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_498"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_339",
+      "input_tokens": 4609,
+      "output_tokens": 454,
+      "estimated_cost_usd": 0.00257,
+      "latency_ms": 6715,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_339",
+      "input_tokens": 3716,
+      "output_tokens": 777,
+      "estimated_cost_usd": 0.0027296000000000004,
+      "latency_ms": 10093,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

@@ -1,0 +1,73 @@
+{
+  "case_id": "case_539",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_539",
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "campaign_briefs/ikea.md",
+    "case_539",
+    "delivery_523",
+    "delivery_524",
+    "delivery_525",
+    "ikea.md",
+    "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "outcome-report_1101",
+    "outcome-report_1102",
+    "outcome-report_1103",
+    "outcome-report_1104",
+    "outcome-report_1105",
+    "outcome-report_1106",
+    "scope_127",
+    "scope_128",
+    "secondary-report_612",
+    "secondary-report_613",
+    "secondary-report_614"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_539",
+      "input_tokens": 5476,
+      "output_tokens": 625,
+      "estimated_cost_usd": 0.0031904,
+      "latency_ms": 8509,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

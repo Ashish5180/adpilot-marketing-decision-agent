@@ -1,0 +1,29 @@
+# Secrets & local environment (NEVER commit)
+.env
+code/.env
+*.key
+*.pem
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local caches & temporary staging
+code/.cache/
+submission-stage/
+agent-trace/
+.DS_Store
+
+# Generated submission archives & local logs (uncomment if you want to track them)
+log.txt
+code.zip
+chat_transcript.zip
+agent-trace.zip
+code/sample_predictions.csv
+code/evaluation/sample_evaluation.md
+code/evaluation/sample_usage_report.md
+code/traces/sample/

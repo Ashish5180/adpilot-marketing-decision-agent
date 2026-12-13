@@ -1,0 +1,98 @@
+{
+  "case_id": "case_295",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213",
+    "campaign_01",
+    "campaign_briefs/ikea.md",
+    "case_295",
+    "delivery_1586",
+    "delivery_1587",
+    "delivery_1588",
+    "delivery_1589",
+    "delivery_1590",
+    "delivery_1591",
+    "ikea.md",
+    "media/ikea/free-kit-family-context-1336231831609815.jpg",
+    "media/ikea/wall-anchoring-dresser-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-family-safety-1471885648118788-preview-1642332730796213.jpg",
+    "media/ikea/wall-anchoring-general-959169843241535-preview-1881889356124209.jpg",
+    "outcome-report_3336",
+    "outcome-report_3337",
+    "outcome-report_3338",
+    "outcome-report_3339",
+    "outcome-report_3340",
+    "outcome-report_3341",
+    "outcome-report_3342",
+    "outcome-report_3343",
+    "outcome-report_3344",
+    "outcome-report_3345",
+    "outcome-report_3346",
+    "outcome-report_3347",
+    "scope_828",
+    "scope_829",
+    "scope_830",
+    "secondary-report_1655",
+    "secondary-report_1656",
+    "secondary-report_1657",
+    "secondary-report_1658",
+    "secondary-report_1659",
+    "secondary-report_1660"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_828"
+        },
+        "allocation_usd": 120.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_295",
+      "input_tokens": 5791,
+      "output_tokens": 411,
+      "estimated_cost_usd": 0.002974,
+      "latency_ms": 5423,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_295",
+      "input_tokens": 4857,
+      "output_tokens": 735,
+      "estimated_cost_usd": 0.0031188,
+      "latency_ms": 9740,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

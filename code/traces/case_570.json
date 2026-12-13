@@ -1,0 +1,110 @@
+{
+  "case_id": "case_570",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad-limit_631",
+    "ad-limit_632",
+    "ad-limit_634",
+    "ad-limit_635",
+    "ad_12",
+    "ad_13",
+    "ad_14",
+    "ad_146",
+    "ad_15",
+    "ad_16",
+    "ad_17",
+    "ad_192",
+    "ad_193",
+    "campaign_03",
+    "campaign_briefs/starbucks.md",
+    "case_570",
+    "delivery_2218",
+    "delivery_2312",
+    "delivery_2313",
+    "delivery_2314",
+    "delivery_2348",
+    "delivery_724",
+    "delivery_725",
+    "media/dunkin/app-linked-breakfast-bundle-preview-3066598337020872.jpg",
+    "media/starbucks/payment-and-rewards-1154833236943632.mp4",
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4",
+    "outcome-report_1049",
+    "outcome-report_1050",
+    "outcome-report_1051",
+    "outcome-report_1052",
+    "outcome-report_4661",
+    "outcome-report_4662",
+    "outcome-report_4856",
+    "outcome-report_4857",
+    "outcome-report_4858",
+    "outcome-report_4859",
+    "outcome-report_4860",
+    "outcome-report_4861",
+    "outcome-report_4930",
+    "outcome-report_4931",
+    "scope_1265",
+    "scope_1335",
+    "scope_1336",
+    "scope_1360",
+    "scope_261",
+    "scope_262",
+    "secondary-report_2329",
+    "secondary-report_2330",
+    "secondary-report_2331",
+    "secondary-report_586",
+    "secondary-report_587",
+    "starbucks.md",
+    "video-segment_460",
+    "video-segment_461",
+    "video-segment_462",
+    "video-segment_499"
+  ],
+  "media_inspected": [
+    "media/starbucks/scheduled-pickup-1094349916323568.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1335"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_570",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_cost_usd": null,
+      "latency_ms": 0,
+      "cached": true
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_570",
+      "input_tokens": 7899,
+      "output_tokens": 604,
+      "estimated_cost_usd": 0.004126,
+      "latency_ms": 7767,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

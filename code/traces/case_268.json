@@ -1,0 +1,94 @@
+{
+  "case_id": "case_268",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_268",
+    "ad-limit_827",
+    "ad-limit_829",
+    "ad-limit_831",
+    "ad-limit_832",
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "campaign_briefs/github.md",
+    "case_268",
+    "delivery_2122",
+    "delivery_2123",
+    "delivery_2124",
+    "github.md",
+    "media/github/automate-release-notes-1123269653856922.mp4",
+    "media/github/one-patch-every-repo-1029248403561261.mp4",
+    "outcome-report_4456",
+    "outcome-report_4457",
+    "outcome-report_4458",
+    "outcome-report_4459",
+    "outcome-report_4460",
+    "outcome-report_4461",
+    "outcome-report_5238",
+    "outcome-report_5239",
+    "scope_1196",
+    "scope_1197",
+    "secondary-report_2170",
+    "secondary-report_2171",
+    "secondary-report_2172",
+    "video-segment_567",
+    "video-segment_568",
+    "video-segment_569",
+    "video-segment_570",
+    "video-segment_571",
+    "video-segment_572"
+  ],
+  "media_inspected": [
+    "media/github/automate-release-notes-1123269653856922.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_203",
+        "scope": {
+          "scope_id": "scope_1196"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_268",
+      "input_tokens": 2759,
+      "output_tokens": 2018,
+      "estimated_cost_usd": 0.0043324,
+      "latency_ms": 24275,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_268",
+      "input_tokens": 11131,
+      "output_tokens": 961,
+      "estimated_cost_usd": 0.0059900000000000005,
+      "latency_ms": 13046,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

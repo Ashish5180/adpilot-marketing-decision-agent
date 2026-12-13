@@ -1,0 +1,81 @@
+{
+  "case_id": "case_218",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-05",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84",
+    "amazon.md",
+    "campaign_18",
+    "campaign_briefs/amazon.md",
+    "case_218",
+    "delivery_967",
+    "delivery_968",
+    "delivery_969",
+    "media/amazon/grocery-feeding-a-household-1075967455322605.mp4",
+    "media/amazon/grocery-fiber-staples-1651592216504856.mp4",
+    "outcome-report_1980",
+    "outcome-report_1981",
+    "outcome-report_1982",
+    "outcome-report_1983",
+    "outcome-report_1984",
+    "outcome-report_1985",
+    "scope_429",
+    "scope_430",
+    "secondary-report_1036",
+    "secondary-report_1037",
+    "secondary-report_1038"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_429"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_218",
+      "input_tokens": 4504,
+      "output_tokens": 472,
+      "estimated_cost_usd": 0.0025568,
+      "latency_ms": 6440,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_218",
+      "input_tokens": 3645,
+      "output_tokens": 734,
+      "estimated_cost_usd": 0.0026324,
+      "latency_ms": 9450,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

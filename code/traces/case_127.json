@@ -1,0 +1,95 @@
+{
+  "case_id": "case_127",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_127",
+    "ad-limit_791",
+    "ad-limit_793",
+    "ad-limit_795",
+    "ad-limit_796",
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31",
+    "att.md",
+    "campaign_06",
+    "campaign_briefs/att.md",
+    "case_127",
+    "delivery_2018",
+    "delivery_2019",
+    "delivery_2020",
+    "media/att/bring-your-phone-still-1448495016928983.jpg",
+    "media/att/bring-your-phone-video-1001434886017838.mp4",
+    "outcome-report_4239",
+    "outcome-report_4240",
+    "outcome-report_4241",
+    "outcome-report_4242",
+    "outcome-report_4243",
+    "outcome-report_4244",
+    "outcome-report_5226",
+    "outcome-report_5227",
+    "scope_1122",
+    "scope_1123",
+    "secondary-report_2080",
+    "secondary-report_2081",
+    "secondary-report_2082",
+    "video-segment_531",
+    "video-segment_532",
+    "video-segment_533",
+    "video-segment_534",
+    "video-segment_535",
+    "video-segment_536"
+  ],
+  "media_inspected": [
+    "media/att/bring-your-phone-video-1001434886017838.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_197",
+        "scope": {
+          "scope_id": "scope_1122"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_127",
+      "input_tokens": 2759,
+      "output_tokens": 746,
+      "estimated_cost_usd": 0.0022972,
+      "latency_ms": 8978,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_127",
+      "input_tokens": 8750,
+      "output_tokens": 1127,
+      "estimated_cost_usd": 0.0053032,
+      "latency_ms": 13935,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

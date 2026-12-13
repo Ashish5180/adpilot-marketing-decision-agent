@@ -1,0 +1,95 @@
+{
+  "case_id": "case_126",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_126",
+    "ad-limit_803",
+    "ad-limit_805",
+    "ad-limit_807",
+    "ad-limit_808",
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "campaign_briefs/lovable.md",
+    "case_126",
+    "delivery_2015",
+    "delivery_2016",
+    "delivery_2017",
+    "lovable.md",
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+    "outcome-report_4233",
+    "outcome-report_4234",
+    "outcome-report_4235",
+    "outcome-report_4236",
+    "outcome-report_4237",
+    "outcome-report_4238",
+    "outcome-report_5230",
+    "outcome-report_5231",
+    "scope_1120",
+    "scope_1121",
+    "secondary-report_2077",
+    "secondary-report_2078",
+    "secondary-report_2079",
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545",
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+  ],
+  "media_inspected": [
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1120"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_126",
+      "input_tokens": 3282,
+      "output_tokens": 2992,
+      "estimated_cost_usd": 0.0061,
+      "latency_ms": 36886,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_126",
+      "input_tokens": 16067,
+      "output_tokens": 1125,
+      "estimated_cost_usd": 0.0082268,
+      "latency_ms": 14158,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

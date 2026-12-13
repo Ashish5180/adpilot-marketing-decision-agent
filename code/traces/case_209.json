@@ -1,0 +1,70 @@
+{
+  "case_id": "case_209",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12",
+    "campaign_briefs/ramp.md",
+    "case_209",
+    "delivery_961",
+    "delivery_962",
+    "delivery_963",
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "outcome-report_1965",
+    "outcome-report_1966",
+    "outcome-report_1967",
+    "outcome-report_1968",
+    "outcome-report_1970",
+    "outcome-report_1971",
+    "ramp.md",
+    "scope_425",
+    "scope_426",
+    "secondary-report_1030",
+    "secondary-report_1031",
+    "secondary-report_1032",
+    "secondary-report_2506",
+    "secondary-report_2507",
+    "secondary-report_2508"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_425"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_209",
+      "input_tokens": 4641,
+      "output_tokens": 454,
+      "estimated_cost_usd": 0.0025828,
+      "latency_ms": 5561,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

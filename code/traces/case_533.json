@@ -1,0 +1,112 @@
+{
+  "case_id": "case_533",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-24",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_605",
+    "ad-limit_606",
+    "ad-limit_607",
+    "ad-limit_608",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "campaign_briefs/samsung.md",
+    "case_533",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_2451",
+    "delivery_2452",
+    "delivery_2453",
+    "delivery_728",
+    "delivery_729",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "outcome-report_5137",
+    "outcome-report_5138",
+    "outcome-report_5139",
+    "outcome-report_5140",
+    "outcome-report_5141",
+    "outcome-report_5142",
+    "samsung.md",
+    "scope_1153",
+    "scope_1209",
+    "scope_1442",
+    "scope_1443",
+    "scope_265",
+    "scope_266",
+    "secondary-report_2462",
+    "secondary-report_2463",
+    "secondary-report_2464",
+    "secondary-report_590",
+    "secondary-report_591"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1442"
+        },
+        "allocation_usd": 60.0
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1443"
+        },
+        "allocation_usd": 90.0
+      }
+    ],
+    "baseline_unallocated_usd": 10.0,
+    "num_decision_metrics": 3,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_533",
+      "input_tokens": 5503,
+      "output_tokens": 748,
+      "estimated_cost_usd": 0.003398,
+      "latency_ms": 11084,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_533",
+      "input_tokens": 5091,
+      "output_tokens": 1261,
+      "estimated_cost_usd": 0.004054,
+      "latency_ms": 15631,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'."
+  ],
+  "error": null
+}

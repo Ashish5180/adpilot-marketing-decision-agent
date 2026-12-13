@@ -1,0 +1,90 @@
+{
+  "case_id": "case_134",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_134",
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_20",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "cadbury.md",
+    "campaign_04",
+    "campaign_briefs/cadbury.md",
+    "case_134",
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_546",
+    "delivery_547",
+    "delivery_548",
+    "delivery_726",
+    "delivery_727",
+    "media/cadbury/secret-santa-jeff-15s-1869056634436699.mp4",
+    "media/cadbury/secret-santa-jeff-6s-1654608049659933.mp4",
+    "media/cadbury/secret-santa-shushing-santa-10s-4489686971290814.mp4",
+    "media/lindt/christmas-gifts-delivered-1155160400293009.jpg",
+    "outcome-report_1053",
+    "outcome-report_1054",
+    "outcome-report_1055",
+    "outcome-report_1056",
+    "outcome-report_1147",
+    "outcome-report_1148",
+    "outcome-report_1149",
+    "outcome-report_1150",
+    "outcome-report_1151",
+    "outcome-report_1152",
+    "outcome-report_4307",
+    "outcome-report_4308",
+    "outcome-report_4403",
+    "outcome-report_4404",
+    "scope_1143",
+    "scope_1176",
+    "scope_142",
+    "scope_143",
+    "scope_263",
+    "scope_264",
+    "secondary-report_588",
+    "secondary-report_589",
+    "secondary-report_636",
+    "secondary-report_637",
+    "secondary-report_638"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_148",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "allocation_usd": 135.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_134",
+      "input_tokens": 5757,
+      "output_tokens": 846,
+      "estimated_cost_usd": 0.0036564000000000006,
+      "latency_ms": 10469,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

@@ -1,0 +1,80 @@
+{
+  "case_id": "case_562",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-17",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57",
+    "campaign_12",
+    "campaign_briefs/ramp.md",
+    "case_562",
+    "delivery_1264",
+    "delivery_1265",
+    "delivery_1266",
+    "media/ramp/ai-cost-ownership-2699190287187759.jpg",
+    "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+    "outcome-report_2653",
+    "outcome-report_2654",
+    "outcome-report_2655",
+    "outcome-report_2656",
+    "outcome-report_2657",
+    "outcome-report_2658",
+    "ramp.md",
+    "scope_623",
+    "scope_624",
+    "secondary-report_1333",
+    "secondary-report_1334",
+    "secondary-report_1335"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_623"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_562",
+      "input_tokens": 4523,
+      "output_tokens": 428,
+      "estimated_cost_usd": 0.002494,
+      "latency_ms": 7480,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_562",
+      "input_tokens": 3624,
+      "output_tokens": 716,
+      "estimated_cost_usd": 0.0025952,
+      "latency_ms": 9393,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

@@ -1,0 +1,121 @@
+{
+  "case_id": "case_161",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "status": "repaired",
+  "attempts": 3,
+  "retrieved_sources": [
+    "ab-test_161",
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_95",
+    "ad_96",
+    "campaign_20",
+    "campaign_briefs/nike.md",
+    "case_161",
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_647",
+    "delivery_648",
+    "delivery_649",
+    "delivery_650",
+    "delivery_738",
+    "delivery_739",
+    "media/new-balance/holiday-footwear-in-store-29554070647538336.jpg",
+    "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+    "media/nike/air-monarch-work-3422506447952881.jpg",
+    "nike.md",
+    "outcome-report_1077",
+    "outcome-report_1078",
+    "outcome-report_1079",
+    "outcome-report_1080",
+    "outcome-report_1349",
+    "outcome-report_1350",
+    "outcome-report_1351",
+    "outcome-report_1352",
+    "outcome-report_1353",
+    "outcome-report_1354",
+    "outcome-report_1355",
+    "outcome-report_1356",
+    "outcome-report_4154",
+    "outcome-report_4155",
+    "outcome-report_4676",
+    "outcome-report_4677",
+    "outcome-report_5217",
+    "scope_1091",
+    "scope_1270",
+    "scope_208",
+    "scope_209",
+    "scope_210",
+    "scope_275",
+    "scope_276",
+    "secondary-report_2500",
+    "secondary-report_600",
+    "secondary-report_601",
+    "secondary-report_741",
+    "secondary-report_742",
+    "secondary-report_743",
+    "secondary-report_744"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_161",
+      "input_tokens": 6107,
+      "output_tokens": 916,
+      "estimated_cost_usd": 0.0039084,
+      "latency_ms": 12912,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_161",
+      "input_tokens": 5683,
+      "output_tokens": 1604,
+      "estimated_cost_usd": 0.0048396,
+      "latency_ms": 19842,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_161",
+      "input_tokens": 5896,
+      "output_tokens": 1612,
+      "estimated_cost_usd": 0.0049376,
+      "latency_ms": 20289,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Request explicitly asks to propose/design a follow-up test, but comparisons_json has no status='proposed' entry.",
+    "Repair attempt 2: Proposed comparison missing 'decision_rule'."
+  ],
+  "error": null
+}

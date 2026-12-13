@@ -1,0 +1,85 @@
+{
+  "case_id": "case_189",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-13",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203",
+    "campaign_30",
+    "campaign_briefs/github.md",
+    "case_189",
+    "delivery_946",
+    "delivery_947",
+    "delivery_948",
+    "github.md",
+    "media/github/automate-release-notes-1123269653856922.mp4",
+    "media/github/one-patch-every-repo-1029248403561261.mp4",
+    "outcome-report_1930",
+    "outcome-report_1931",
+    "outcome-report_1932",
+    "outcome-report_1933",
+    "outcome-report_1934",
+    "outcome-report_1935",
+    "outcome-report_1936",
+    "scope_415",
+    "scope_416",
+    "secondary-report_1015",
+    "secondary-report_1016",
+    "secondary-report_1017",
+    "secondary-report_2516",
+    "secondary-report_2517",
+    "secondary-report_2518"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_415"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_189",
+      "input_tokens": 4734,
+      "output_tokens": 398,
+      "estimated_cost_usd": 0.0025304,
+      "latency_ms": 7031,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_189",
+      "input_tokens": 3788,
+      "output_tokens": 731,
+      "estimated_cost_usd": 0.0026848,
+      "latency_ms": 10213,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

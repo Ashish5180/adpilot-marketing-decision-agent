@@ -1,0 +1,95 @@
+{
+  "case_id": "case_351",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-07",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40",
+    "apple.md",
+    "campaign_08",
+    "campaign_briefs/apple.md",
+    "case_351",
+    "delivery_1639",
+    "delivery_1640",
+    "delivery_1641",
+    "delivery_1642",
+    "delivery_1643",
+    "delivery_1644",
+    "media/apple/android-trade-in-1059952120380116.jpg",
+    "media/apple/iphone-trade-in-1446205074020714.jpg",
+    "outcome-report_3447",
+    "outcome-report_3448",
+    "outcome-report_3449",
+    "outcome-report_3450",
+    "outcome-report_3451",
+    "outcome-report_3452",
+    "outcome-report_3453",
+    "outcome-report_3454",
+    "outcome-report_3455",
+    "outcome-report_3456",
+    "outcome-report_3457",
+    "outcome-report_3458",
+    "scope_864",
+    "scope_865",
+    "scope_866",
+    "secondary-report_1708",
+    "secondary-report_1709",
+    "secondary-report_1710",
+    "secondary-report_1711",
+    "secondary-report_1712",
+    "secondary-report_1713"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_38",
+        "scope": {
+          "scope_id": "scope_865"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_351",
+      "input_tokens": 5712,
+      "output_tokens": 496,
+      "estimated_cost_usd": 0.0030784000000000002,
+      "latency_ms": 6190,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_351",
+      "input_tokens": 4879,
+      "output_tokens": 736,
+      "estimated_cost_usd": 0.0031292000000000004,
+      "latency_ms": 10862,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

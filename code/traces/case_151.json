@@ -1,0 +1,79 @@
+{
+  "case_id": "case_151",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-21",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182",
+    "bose.md",
+    "campaign_26",
+    "campaign_briefs/bose.md",
+    "case_151",
+    "delivery_914",
+    "delivery_915",
+    "delivery_916",
+    "media/bose/coastal-quietcomfort-headphones-4530401040552792.mp4",
+    "media/bose/coastal-sport-open-earbuds-2400310990780695.jpg",
+    "outcome-report_1858",
+    "outcome-report_1859",
+    "outcome-report_1860",
+    "outcome-report_1861",
+    "outcome-report_1862",
+    "outcome-report_1863",
+    "scope_394",
+    "scope_395",
+    "secondary-report_983",
+    "secondary-report_984",
+    "secondary-report_985"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_394"
+        },
+        "allocation_usd": 155.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_151",
+      "input_tokens": 4557,
+      "output_tokens": 391,
+      "estimated_cost_usd": 0.0024484,
+      "latency_ms": 5773,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_151",
+      "input_tokens": 3596,
+      "output_tokens": 713,
+      "estimated_cost_usd": 0.0025792,
+      "latency_ms": 10741,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

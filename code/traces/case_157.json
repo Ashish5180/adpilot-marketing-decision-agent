@@ -1,0 +1,91 @@
+{
+  "case_id": "case_157",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99",
+    "campaign_21",
+    "campaign_briefs/puma.md",
+    "case_157",
+    "delivery_2044",
+    "delivery_2045",
+    "delivery_2046",
+    "media/puma/app-early-access-1829335934289583.jpg",
+    "media/puma/app-exclusive-drops-1080446293931056.jpg",
+    "outcome-report_4294",
+    "outcome-report_4295",
+    "outcome-report_4296",
+    "outcome-report_4297",
+    "outcome-report_4298",
+    "outcome-report_4299",
+    "puma.md",
+    "scope_1141",
+    "scope_1142",
+    "secondary-report_2101",
+    "secondary-report_2102",
+    "secondary-report_2103"
+  ],
+  "media_inspected": [
+    "media/puma/app-early-access-1829335934289583.jpg",
+    "media/puma/app-exclusive-drops-1080446293931056.jpg"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1141"
+        },
+        "allocation_usd": 130.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_157",
+      "input_tokens": 898,
+      "output_tokens": 265,
+      "estimated_cost_usd": 0.0007832000000000001,
+      "latency_ms": 4184,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_157",
+      "input_tokens": 929,
+      "output_tokens": 182,
+      "estimated_cost_usd": 0.0006628,
+      "latency_ms": 2779,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_157",
+      "input_tokens": 5257,
+      "output_tokens": 537,
+      "estimated_cost_usd": 0.002962,
+      "latency_ms": 7541,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

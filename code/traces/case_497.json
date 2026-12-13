@@ -1,0 +1,82 @@
+{
+  "case_id": "case_497",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-08",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199",
+    "campaign_24",
+    "campaign_briefs/lovable.md",
+    "case_497",
+    "delivery_1198",
+    "delivery_1199",
+    "delivery_1200",
+    "lovable.md",
+    "media/lovable/tools-that-fit-15s-2671352843267916.mp4",
+    "media/lovable/tools-that-fit-35s-1553684446562893.mp4",
+    "outcome-report_2505",
+    "outcome-report_2506",
+    "outcome-report_2507",
+    "outcome-report_2508",
+    "outcome-report_2509",
+    "outcome-report_2510",
+    "scope_581",
+    "scope_582",
+    "secondary-report_1267",
+    "secondary-report_1268",
+    "secondary-report_1269"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_581"
+        },
+        "allocation_usd": 145.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_497",
+      "input_tokens": 4539,
+      "output_tokens": 519,
+      "estimated_cost_usd": 0.002646,
+      "latency_ms": 6954,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_497",
+      "input_tokens": 3733,
+      "output_tokens": 806,
+      "estimated_cost_usd": 0.0027828,
+      "latency_ms": 10889,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'verified_decision_metrics_eligible_scopes'.; Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}

@@ -1,0 +1,106 @@
+{
+  "case_id": "case_107",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-27",
+  "status": "ok",
+  "attempts": 1,
+  "retrieved_sources": [
+    "ab-test_107",
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_44",
+    "ad_45",
+    "campaign_09",
+    "campaign_briefs/samsung.md",
+    "case_107",
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_573",
+    "delivery_574",
+    "delivery_575",
+    "delivery_576",
+    "delivery_728",
+    "delivery_729",
+    "media/google-pixel/hilight-messaging-feature-preview-1961730711459941.jpg",
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4",
+    "media/samsung/fold8-quick-share-2640137879781161.mp4",
+    "outcome-report_1057",
+    "outcome-report_1058",
+    "outcome-report_1059",
+    "outcome-report_1060",
+    "outcome-report_1201",
+    "outcome-report_1202",
+    "outcome-report_1203",
+    "outcome-report_1204",
+    "outcome-report_1205",
+    "outcome-report_1206",
+    "outcome-report_1207",
+    "outcome-report_1208",
+    "outcome-report_4337",
+    "outcome-report_4338",
+    "outcome-report_4500",
+    "outcome-report_4501",
+    "samsung.md",
+    "scope_1153",
+    "scope_1209",
+    "scope_160",
+    "scope_161",
+    "scope_265",
+    "scope_266",
+    "secondary-report_590",
+    "secondary-report_591",
+    "secondary-report_664",
+    "secondary-report_665",
+    "secondary-report_666",
+    "secondary-report_667"
+  ],
+  "media_inspected": [
+    "media/samsung/fold8-keep-group-chats-1127073049896464.mp4"
+  ],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_156",
+        "scope": {
+          "scope_id": "scope_160"
+        },
+        "allocation_usd": 160.0
+      }
+    ],
+    "baseline_unallocated_usd": 0.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 1
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "creative",
+      "case_id": "case_107",
+      "input_tokens": 2387,
+      "output_tokens": 942,
+      "estimated_cost_usd": 0.002462,
+      "latency_ms": 11926,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_107",
+      "input_tokens": 7902,
+      "output_tokens": 813,
+      "estimated_cost_usd": 0.0044616000000000005,
+      "latency_ms": 10487,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [],
+  "error": null
+}

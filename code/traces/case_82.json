@@ -1,0 +1,89 @@
+{
+  "case_id": "case_82",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "status": "repaired",
+  "attempts": 2,
+  "retrieved_sources": [
+    "ad-limit_489",
+    "ad-limit_490",
+    "ad-limit_491",
+    "ad-limit_492",
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207",
+    "campaign_29",
+    "campaign_briefs/cursor.md",
+    "case_82",
+    "cursor.md",
+    "delivery_2376",
+    "delivery_2377",
+    "media/cursor/demo-first-review-1533986461599660.mp4",
+    "media/cursor/review-agent-work-faster-1594766782215046.mp4",
+    "outcome-report_4987",
+    "outcome-report_4988",
+    "outcome-report_4989",
+    "outcome-report_4990",
+    "scope_1381",
+    "scope_1382",
+    "secondary-report_2387",
+    "secondary-report_2388"
+  ],
+  "media_inspected": [],
+  "deterministic_summary": {
+    "mode": "standard",
+    "baseline_allocations": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "allocation_usd": 72.0
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "allocation_usd": 38.0
+      }
+    ],
+    "baseline_unallocated_usd": 15.0,
+    "num_decision_metrics": 2,
+    "num_completed_comparisons": 0
+  },
+  "llm_calls": [
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "decision",
+      "case_id": "case_82",
+      "input_tokens": 4713,
+      "output_tokens": 711,
+      "estimated_cost_usd": 0.0030228,
+      "latency_ms": 9127,
+      "cached": false
+    },
+    {
+      "provider": "openai",
+      "model": "gpt-4.1-mini",
+      "stage": "repair",
+      "case_id": "case_82",
+      "input_tokens": 4092,
+      "output_tokens": 1079,
+      "estimated_cost_usd": 0.0033632000000000002,
+      "latency_ms": 13016,
+      "cached": false
+    }
+  ],
+  "eval_issues": [],
+  "repair_actions": [
+    "Repair attempt 1: Invalid or out-of-scope source_id cited: 'deterministic_baseline_optimization'."
+  ],
+  "error": null
+}
